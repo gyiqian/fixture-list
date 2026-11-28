@@ -1,0 +1,1544 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>观赛日历 · 体育赛事时间表</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e8344e'/%3E%3Ccircle cx='32' cy='26' r='12' fill='none' stroke='%23f4c452' stroke-width='5'/%3E%3Cpath d='M24 38l-4 16 12-7 12 7-4-16' fill='%23f4c452'/%3E%3C/svg%3E" />
+<style>
+  /* 主题：html[data-theme] 控制；默认深色，浅色覆盖下方变量 */
+  :root, html[data-theme="dark"]{
+    --bg:#0a0e17; --bg2:#0e1421;
+    --card:#141c2c; --card2:#182238; --card-hi:#1d2a45;
+    --line:#25324d; --line-soft:#1c2740;
+    --txt:#eef3fb; --txt2:#a7b6d0; --txt3:#6f809d;
+    --red:#e8344e; --red-d:#c22438;
+    --gold:#f4c452; --gold-d:#d9a52f;
+    --green:#3ddc97; --blue:#5aa9ff; --violet:#b18cff; --orange:#ff9f45;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+    --radius-sm:6px;
+    --hdr-grad:linear-gradient(180deg,var(--card2),var(--card));
+    --chip-bg:rgba(255,255,255,.03);
+    --chip-line:#3a4d73;
+    --seg-bg:rgba(255,255,255,.02);
+    --hover-weak:rgba(255,255,255,.06);
+    --input-bg:#0c1422;
+    --dialog-bg:linear-gradient(180deg,#162034,#111927);
+    --dialog-line:#2b3a5c;
+    --toast-bg:#1d2a45; --toast-line:#37496e;
+    --mask:rgba(4,7,13,.7);
+    --tcol-bg:rgba(0,0,0,.12);
+    --ev-shadow:0 10px 24px rgba(0,0,0,.28);
+    --gold-txt:#ffdc8c; --gold-bg:rgba(244,196,82,.16); --gold-line:rgba(244,196,82,.5);
+    --red-txt:#ff9dab; --red-bg:rgba(232,52,78,.14); --red-line:rgba(232,52,78,.4);
+    --semi-txt:#ffc08a; --semi-bg:rgba(255,159,69,.13); --semi-line:rgba(255,159,69,.35);
+    --quarter-txt:#d3c1ff; --quarter-bg:rgba(177,140,255,.13); --quarter-line:rgba(177,140,255,.35);
+    --round-txt:#a9d2ff; --round-bg:rgba(90,169,255,.12); --round-line:rgba(90,169,255,.32);
+    --league-txt:#a5f0cf; --league-bg:rgba(61,220,151,.12); --league-line:rgba(61,220,151,.3);
+    --group-txt:#c3cfe3; --group-bg:rgba(140,157,185,.12); --group-line:rgba(140,157,185,.3);
+    --cn-txt:#ffb3bf; --cn-bg:rgba(232,52,78,.14); --cn-line:rgba(232,52,78,.4);
+    --cn-match:#ffd7dd;
+    --chan-txt:#b9d9ff; --chan-bg:rgba(90,169,255,.1); --chan-line:rgba(90,169,255,.28);
+    --chan-cctv-txt:#ffbcc5; --chan-cctv-bg:rgba(232,52,78,.1); --chan-cctv-line:rgba(232,52,78,.3);
+    --auto-txt:#8fd3a8; --auto-line:rgba(61,220,151,.35);
+    --fb-txt:#c3cfe3; --fb-bg:rgba(140,157,185,.14); --fb-line:rgba(140,157,185,.35);
+    --seg-on-bg:rgba(90,169,255,.16); --seg-on-txt:#cfe6ff;
+    --chip-on-txt:#ffc9d1; --chip-on-bg:rgba(232,52,78,.14); --chip-on-line:rgba(232,52,78,.55);
+    --gold-chip-txt:#ffe3a3; --gold-chip-bg:rgba(244,196,82,.15); --gold-chip-line:rgba(244,196,82,.6);
+    --toggle-bg:#2a3854; --toggle-knob:#8c9db9; --toggle-on-txt:#bff5dd; --toggle-on-knob:rgba(61,220,151,.35);
+    --form-ok-bg:rgba(232,52,78,.07); --addbtn-txt:#ffc9d1;
+    --today-line:rgba(244,196,82,.45); --today-pip:#ffe9a8;
+    --wb-bg:linear-gradient(180deg,rgba(255,255,255,.012),transparent);
+    --hdr-shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  html[data-theme="light"]{
+    --bg:#f4f6fb; --bg2:#eef1f8;
+    --card:#ffffff; --card2:#ffffff; --card-hi:#f2f5fb;
+    --line:#dde3ee; --line-soft:#e9edf5;
+    --txt:#16202f; --txt2:#47566d; --txt3:#7c8799;
+    --red:#d9253d; --red-d:#b01a2f;
+    --gold:#b9820f; --gold-d:#9a6a08;
+    --green:#0b8f5c; --blue:#2563c9; --violet:#6d3fd4; --orange:#c2700f;
+    --shadow:0 8px 24px rgba(22,32,47,.08);
+    --radius-sm:6px;
+    --hdr-grad:linear-gradient(180deg,#ffffff,#fbfcff);
+    --chip-bg:#ffffff;
+    --chip-line:#c3cddc;
+    --seg-bg:#f7f9fd;
+    --hover-weak:rgba(22,32,47,.06);
+    --input-bg:#ffffff;
+    --dialog-bg:linear-gradient(180deg,#ffffff,#f7f9fd);
+    --dialog-line:#d6deea;
+    --toast-bg:#ffffff; --toast-line:#c3cddc;
+    --mask:rgba(22,32,47,.35);
+    --tcol-bg:#f6f8fc;
+    --ev-shadow:0 8px 20px rgba(22,32,47,.08);
+    --gold-txt:#8a5c04; --gold-bg:rgba(185,130,15,.12); --gold-line:rgba(185,130,15,.4);
+    --red-txt:#b01a2f; --red-bg:rgba(217,37,61,.08); --red-line:rgba(217,37,61,.35);
+    --semi-txt:#9a4d04; --semi-bg:rgba(194,112,15,.1); --semi-line:rgba(194,112,15,.35);
+    --quarter-txt:#5a2fb0; --quarter-bg:rgba(109,63,212,.1); --quarter-line:rgba(109,63,212,.3);
+    --round-txt:#1a4fa0; --round-bg:rgba(37,99,201,.1); --round-line:rgba(37,99,201,.3);
+    --league-txt:#076b45; --league-bg:rgba(11,143,92,.1); --league-line:rgba(11,143,92,.3);
+    --group-txt:#47566d; --group-bg:rgba(71,86,109,.09); --group-line:rgba(71,86,109,.28);
+    --cn-txt:#b01a2f; --cn-bg:rgba(217,37,61,.08); --cn-line:rgba(217,37,61,.35);
+    --cn-match:#a8142a;
+    --chan-txt:#1a4fa0; --chan-bg:rgba(37,99,201,.08); --chan-line:rgba(37,99,201,.25);
+    --chan-cctv-txt:#b01a2f; --chan-cctv-bg:rgba(217,37,61,.08); --chan-cctv-line:rgba(217,37,61,.28);
+    --auto-txt:#076b45; --auto-line:rgba(11,143,92,.3);
+    --fb-txt:#47566d; --fb-bg:rgba(71,86,109,.1); --fb-line:rgba(71,86,109,.3);
+    --seg-on-bg:rgba(37,99,201,.12); --seg-on-txt:#1a4fa0;
+    --chip-on-txt:#b01a2f; --chip-on-bg:rgba(217,37,61,.08); --chip-on-line:rgba(217,37,61,.45);
+    --gold-chip-txt:#8a5c04; --gold-chip-bg:rgba(185,130,15,.12); --gold-chip-line:rgba(185,130,15,.45);
+    --toggle-bg:#dfe6f0; --toggle-knob:#9aa7b8; --toggle-on-txt:#076b45; --toggle-on-knob:rgba(11,143,92,.3);
+    --form-ok-bg:rgba(217,37,61,.06); --addbtn-txt:#b01a2f;
+    --today-line:rgba(185,130,15,.45); --today-pip:#8a5c04;
+    --wb-bg:linear-gradient(180deg,rgba(22,32,47,.02),transparent);
+    --hdr-shadow:0 6px 18px rgba(22,32,47,.07);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1100px 520px at 12% -8%, rgba(232,52,78,.12), transparent 60%),
+      radial-gradient(900px 480px at 92% -12%, rgba(244,196,82,.09), transparent 60%),
+      var(--bg);
+    transition:background-color .2s ease,color .2s ease;
+    color:var(--txt);
+    font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:14px; line-height:1.6; min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  button,input,select{font-family:inherit;font-size:inherit;color:inherit}
+  button{cursor:pointer;border:none;background:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px 72px}
+
+  /* ---------- header ---------- */
+  header.top{position:relative;padding:26px 0 0}
+  .topbar{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:14px}
+  .logo{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:24px;
+    background:linear-gradient(145deg,var(--red),#8f1425);
+    box-shadow:0 8px 22px rgba(232,52,78,.35), inset 0 1px 0 rgba(255,255,255,.25);
+  }
+  h1{margin:0;font-size:23px;letter-spacing:.5px;line-height:1.25}
+  h1 small{display:block;font-size:11.5px;color:var(--txt3);font-weight:400;letter-spacing:.3px;margin-top:3px}
+  .toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:10px;
+    background:var(--card);border:1px solid var(--line);color:var(--txt2);
+    font-size:12.5px;transition:.16s;white-space:nowrap;
+  }
+  .btn:hover{background:var(--card-hi);color:var(--txt);border-color:var(--chip-line)}
+  .btn.primary{background:linear-gradient(145deg,var(--red),var(--red-d));border-color:transparent;color:#fff;font-weight:600}
+  .btn.primary:hover{filter:brightness(1.08)}
+  .btn.ghost{background:transparent}
+  .btn.tiny{padding:5px 9px;font-size:11.5px;border-radius:8px}
+
+  /* ---------- date nav ---------- */
+  .datenav{
+    margin-top:20px;background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:16px;padding:12px;
+    display:flex;align-items:stretch;gap:10px;box-shadow:var(--shadow);
+  }
+  .nav-arrow{
+    flex:0 0 42px;display:grid;place-items:center;border-radius:11px;
+    background:rgba(255,255,255,.03);border:1px solid var(--line-soft);color:var(--txt2);
+    font-size:18px;transition:.16s;
+  }
+  .nav-arrow:hover{background:var(--card-hi);color:var(--txt)}
+  .daystrip{display:flex;gap:6px;overflow-x:auto;flex:1;padding:1px;scrollbar-width:none;-ms-overflow-style:none}
+  .daystrip::-webkit-scrollbar{display:none}
+  .daychip{
+    flex:1 0 76px;min-width:76px;padding:8px 4px 7px;border-radius:12px;text-align:center;
+    border:1px solid transparent;background:transparent;color:var(--txt2);position:relative;transition:.16s;
+  }
+  .daychip:hover{background:var(--hover-weak)}
+  .daychip .dw{font-size:10.5px;color:var(--txt3);letter-spacing:.5px}
+  .daychip .dn{font-size:19px;font-weight:700;color:var(--txt);line-height:1.3;font-variant-numeric:tabular-nums}
+  .daychip .dm{font-size:10px;color:var(--txt3);height:13px}
+  .daychip .pips{display:flex;justify-content:center;gap:2px;height:4px;margin-top:3px}
+  .pip-gold{width:4px;height:4px;border-radius:50%;background:var(--gold)}
+  .daychip.is-today{border-color:var(--today-line)}
+  .daychip.is-today .dw{color:var(--gold)}
+  .daychip.is-active{background:linear-gradient(160deg,var(--red),var(--red-d));border-color:transparent;box-shadow:0 6px 16px rgba(232,52,78,.35)}
+  .daychip.is-active .dw,.daychip.is-active .dn,.daychip.is-active .dm{color:#fff}
+  .daychip.is-active .pip-gold{background:#ffe9a8}
+  .jumpbox{display:flex;align-items:center;gap:6px;padding-left:2px}
+  .jumpbox input[type=date]{
+    background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;
+    color:var(--txt);font-size:12.5px;color-scheme:var(--scheme,dark);width:145px;
+  }
+
+  /* ---------- summary strip ---------- */
+  .summary{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 4px}
+  .sum-title{font-size:17px;font-weight:700;letter-spacing:.3px}
+  .sum-title .rel{color:var(--gold);font-size:12px;font-weight:600;margin-left:8px}
+  .sum-meta{color:var(--txt3);font-size:12px}
+  .stat{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:11.5px;color:var(--txt2)}
+  .stat b{color:var(--txt);font-weight:700}
+  .stat.g{border-color:rgba(244,196,82,.35);color:var(--gold)}
+  .stat.r{border-color:var(--red-line);color:var(--red-txt)}
+
+  /* ---------- panel / filters ---------- */
+  .panel{
+    background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);
+    border-radius:16px;padding:14px 16px 12px;margin-top:14px;box-shadow:var(--shadow);
+  }
+  .frow{display:flex;gap:12px;align-items:flex-start;padding:8px 0}
+  .frow + .frow{border-top:1px dashed var(--line-soft)}
+  .flabel{flex:0 0 76px;padding-top:4px;font-size:12px;color:var(--txt3);letter-spacing:.5px}
+  .fbody{flex:1;display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+  .chip{
+    display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:999px;
+    background:var(--chip-bg);border:1px solid var(--line);color:var(--txt2);
+    font-size:12px;transition:.15s;user-select:none;
+  }
+  .chip:hover{border-color:var(--chip-line);color:var(--txt)}
+  .chip .cnt{font-size:10px;color:var(--txt3);font-variant-numeric:tabular-nums}
+  .chip.on{background:var(--chip-on-bg);border-color:var(--chip-on-line);color:var(--chip-on-txt)}
+  .chip.on .cnt{color:var(--red-txt)}
+  .chip.gold.on{background:var(--gold-chip-bg);border-color:var(--gold-chip-line);color:var(--gold-chip-txt)}
+  .chip.gold.on .cnt{color:var(--gold-chip-txt)}
+  .chip.add{border-style:dashed;color:var(--txt3)}
+  .chip .x{opacity:.55;font-size:13px;margin-left:1px}
+  .chip .x:hover{opacity:1;color:var(--red-txt)}
+  .toggle{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:10px;background:var(--chip-bg);border:1px solid var(--line);font-size:12.5px;color:var(--txt2);transition:.15s}
+  .toggle:hover{border-color:var(--chip-line)}
+  .toggle .knob{width:28px;height:16px;border-radius:999px;background:var(--toggle-bg);position:relative;transition:.18s;flex:0 0 auto}
+  .toggle .knob::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:var(--toggle-knob);transition:.18s}
+  .toggle.on{border-color:var(--auto-line);color:var(--toggle-on-txt)}
+  .toggle.on .knob{background:var(--toggle-on-knob)}
+  .toggle.on .knob::after{left:14px;background:var(--green)}
+  .toggle.gold.on{border-color:var(--gold-chip-line);color:var(--gold-chip-txt)}
+  .toggle.gold.on .knob{background:var(--gold-chip-bg)}
+  .toggle.gold.on .knob::after{background:var(--gold)}
+  .timewin{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--txt2);padding:0 4px}
+  .timewin input[type=range]{width:96px;accent-color:var(--green);height:3px}
+  .timewin b{color:var(--txt);font-variant-numeric:tabular-nums;font-weight:600}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--seg-bg)}
+  .seg button{padding:5px 10px;font-size:12px;color:var(--txt3);border-right:1px solid var(--line-soft)}
+  .seg button:last-child{border-right:none}
+  .seg button.on{background:var(--seg-on-bg);color:var(--seg-on-txt)}
+  .hint{font-size:11.5px;color:var(--txt3);margin-top:2px}
+  #searchInput::placeholder{color:var(--txt3)}
+  #searchInput:focus{outline:none;border-color:rgba(232,52,78,.55);box-shadow:0 0 0 3px rgba(232,52,78,.1)}
+  .linkbtn{color:var(--blue);font-size:11.5px;text-decoration:none}
+  .linkbtn:hover{text-decoration:underline}
+
+  /* ---------- list ---------- */
+  .list{margin-top:18px;display:flex;flex-direction:column;gap:20px}
+  .sect-title{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--txt3);letter-spacing:1px;margin:0 0 8px 2px}
+  .sect-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+  .sect-title b{color:var(--txt2);font-weight:600}
+  .ev{
+    display:grid;grid-template-columns:78px 1fr;gap:0;position:relative;
+    background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;transition:.16s;
+  }
+  .ev + .ev{margin-top:9px}
+  .ev:hover{border-color:var(--chip-line);transform:translateY(-1px);box-shadow:var(--ev-shadow)}
+  .ev.is-gold{border-color:var(--gold-line)}
+  .ev.is-gold::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--gold),var(--gold-d))}
+  .ev.is-past{opacity:.62}
+  .ev.is-past:hover{opacity:.82}
+  .ev.is-custom{border-style:dashed}
+  .tcol{
+    padding:13px 8px 13px 14px;border-right:1px solid var(--line-soft);
+    display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--tcol-bg);
+  }
+  .tcol .t{font-size:17px;font-weight:750;letter-spacing:.5px;font-variant-numeric:tabular-nums;line-height:1.25;color:var(--txt)}
+  .tcol .dur{font-size:10px;color:var(--txt3)}
+  .tcol .nighttag{color:var(--orange)}
+  .tcol .moon{font-size:12px;opacity:.85}
+  .tcol .live{margin-top:2px;font-size:9px;background:var(--red);color:#fff;padding:1px 5px;border-radius:4px;letter-spacing:.5px;animation:pulse 1.6s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+  .body{padding:11px 14px 12px;min-width:0}
+  .evhead{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:3px}
+  .sport{font-size:11.5px;color:var(--txt2);background:var(--hover-weak);padding:1px 8px;border-radius:6px;letter-spacing:.3px;white-space:nowrap}
+  .tour{font-size:14px;font-weight:700;letter-spacing:.2px;color:var(--txt)}
+  .medal{
+    display:inline-flex;align-items:center;gap:2px;font-size:11px;padding:1px 7px;border-radius:6px;
+    background:var(--gold-bg);border:1px solid var(--gold-line);color:var(--gold-txt);font-weight:600;white-space:nowrap;
+  }
+  .stage{font-size:11px;padding:1px 7px;border-radius:6px;white-space:nowrap;border:1px solid transparent}
+  .st-gold{background:var(--gold-bg);color:var(--gold-txt);border-color:var(--gold-line)}
+  .st-final{background:var(--red-bg);color:var(--red-txt);border-color:var(--red-line)}
+  .st-semi{background:var(--semi-bg);color:var(--semi-txt);border-color:var(--semi-line)}
+  .st-quarter{background:var(--quarter-bg);color:var(--quarter-txt);border-color:var(--quarter-line)}
+  .st-round{background:var(--round-bg);color:var(--round-txt);border-color:var(--round-line)}
+  .st-league{background:var(--league-bg);color:var(--league-txt);border-color:var(--league-line)}
+  .st-group{background:var(--group-bg);color:var(--group-txt);border-color:var(--group-line)}
+  .cnbadge{font-size:11px;padding:1px 7px;border-radius:6px;background:var(--cn-bg);border:1px solid var(--cn-line);color:var(--cn-txt);white-space:nowrap}
+  .match{font-size:15px;font-weight:650;display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:2px 0 4px;color:var(--txt)}
+  .match .vs{font-size:11px;color:var(--txt3);font-weight:500;letter-spacing:1px}
+  .match .side{display:inline-flex;align-items:baseline;gap:5px}
+  .match .side.cn{color:var(--cn-match)}
+  .match .fl{font-size:15px;transform:translateY(.5px)}
+  .match .pl{font-size:11px;color:var(--txt3);font-weight:400}
+  .meta{display:flex;flex-wrap:wrap;gap:5px;align-items:center;font-size:11.5px;color:var(--txt3)}
+  .chan{display:inline-flex;align-items:center;gap:4px;background:var(--chan-bg);border:1px solid var(--chan-line);color:var(--chan-txt);padding:1px 7px;border-radius:6px;font-size:11px}
+  .chan.cctv{background:var(--chan-cctv-bg);border-color:var(--chan-cctv-line);color:var(--chan-cctv-txt)}
+  .meta .dot{opacity:.45}
+  .note{font-size:11.5px;color:var(--txt2);margin-top:4px;padding-left:1px}
+  .notesub{font-size:10.5px;color:var(--txt3);margin-top:3px}
+  .notesub a{color:var(--txt3);text-decoration:underline dotted}
+  .act{display:flex;gap:4px;margin-left:auto}
+  .act button{font-size:11px;color:var(--txt3);padding:2px 6px;border-radius:6px}
+  .act button:hover{background:var(--hover-weak);color:var(--txt)}
+  .addline{display:flex;align-items:center;gap:8px;margin-top:10px}
+  .addline .line{flex:1;height:1px;background:var(--line-soft)}
+  .addbtn{font-size:12px;color:var(--txt2);border:1px dashed var(--line);padding:7px 14px;border-radius:10px;transition:.15s}
+  .addbtn:hover{border-color:var(--red-line);color:var(--addbtn-txt);background:var(--form-ok-bg)}
+  .empty{
+    margin-top:22px;padding:44px 20px;text-align:center;border:1px dashed var(--line);border-radius:16px;
+    background:var(--wb-bg);
+  }
+  .empty .ico{font-size:34px;opacity:.5}
+  .empty h3{margin:8px 0 4px;font-size:15px;color:var(--txt2)}
+  .empty p{margin:0 0 14px;font-size:12.5px;color:var(--txt3)}
+
+  /* ---------- footer / calendar ---------- */
+  .footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line-soft);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:flex-start}
+  .footer .src{font-size:11px;color:var(--txt3);max-width:760px;line-height:1.8}
+  .footer .src b{color:var(--txt2)}
+  .cal{margin-top:18px}
+  .cal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+  .cal-item{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:9px 11px}
+  .cal-item .ttl{font-size:12.5px;font-weight:650;color:var(--txt)}
+  .cal-item .dt{font-size:11px;color:var(--txt3);margin-top:1px}
+  .cal-item .stt{display:inline-block;margin-top:4px;font-size:10px;padding:0 6px;border-radius:5px}
+  .cal-item.past{opacity:.55}
+  .cal-item.soon .stt{background:var(--gold-bg);color:var(--gold-txt);border:1px solid var(--gold-line)}
+  .cal-item.live .stt{background:var(--league-bg);color:var(--league-txt);border:1px solid var(--auto-line)}
+  .cal-item.done .stt{background:var(--group-bg);color:var(--group-txt);border:1px solid var(--group-line)}
+
+  /* ---------- modal ---------- */
+  .mask{position:fixed;inset:0;background:var(--mask);backdrop-filter:blur(3px);display:none;place-items:center;z-index:50;padding:20px}
+  .mask.open{display:grid}
+  .dialog{width:min(680px,100%);max-height:88vh;overflow:auto;background:var(--dialog-bg);border:1px solid var(--dialog-line);border-radius:18px;padding:22px 22px 18px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+  .dialog h2{margin:0 0 3px;font-size:18px}
+  .dialog .sub{margin:0 0 16px;font-size:12px;color:var(--txt3)}
+  .form{display:grid;grid-template-columns:1fr 1fr;gap:11px 14px}
+  .form .full{grid-column:1/-1}
+  .form label{display:block;font-size:11.5px;color:var(--txt2);margin-bottom:4px}
+  .form input[type=text],.form input[type=date],.form input[type=time],.form select,.form textarea{
+    width:100%;background:var(--input-bg);border:1px solid var(--line);border-radius:9px;padding:8px 10px;color:var(--txt);font-size:13px;
+  }
+  .form textarea{resize:vertical;min-height:52px}
+  .form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:rgba(232,52,78,.6)}
+  .checks{display:flex;gap:16px;flex-wrap:wrap;padding-top:2px}
+  .checks label{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--txt2);cursor:pointer}
+  .checks input{accent-color:var(--red);width:15px;height:15px}
+  .dialog .actions{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+  .dialog .actions .right{display:flex;gap:8px}
+  .err{color:var(--red-txt);font-size:12px;min-height:16px;margin-top:8px}
+
+
+  .fbadge{
+    display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:15px;
+    padding:0 4px;border-radius:4px;background:var(--fb-bg);border:1px solid var(--fb-line);
+    color:var(--fb-txt);font-size:9.5px;font-weight:800;letter-spacing:.5px;line-height:1;font-family:"Segoe UI",Arial,sans-serif;
+    transform:translateY(-1px);flex:0 0 auto;
+  }
+  .fbadge.cn{background:var(--cn-bg);border-color:var(--cn-line);color:var(--cn-txt)}
+
+  .autotag{font-size:9.5px;color:var(--auto-txt);border:1px solid var(--auto-line);border-radius:4px;padding:0 5px;letter-spacing:.3px;white-space:nowrap}
+  .cnpill{
+    display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:15px;padding:0 4px;
+    border-radius:4px;background:#c62438;color:#fff;font-size:9px;font-weight:800;letter-spacing:.6px;
+    line-height:1;font-family:"Segoe UI",Arial,sans-serif;margin-right:3px;vertical-align:1px;
+  }
+  .ev:not(.is-past) .tcol .dur.end{display:none}
+  .nighttag{font-size:9.5px;color:var(--orange);border:1px solid rgba(255,159,69,.4);border-radius:4px;padding:0 4px;margin-top:3px;letter-spacing:.5px}
+  .evhead{row-gap:5px}
+  .evhead .act{margin-left:auto}
+
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,18px);opacity:0;pointer-events:none;
+    background:var(--toast-bg);border:1px solid var(--toast-line);color:var(--txt);padding:9px 18px;border-radius:11px;
+    font-size:12.5px;z-index:80;transition:.25s;box-shadow:0 12px 34px rgba(0,0,0,.5);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  .legend{display:flex;flex-wrap:wrap;gap:12px;font-size:11px;color:var(--txt3);margin-top:10px}
+  .legend span{display:inline-flex;align-items:center;gap:5px}
+  .sw{width:9px;height:9px;border-radius:3px;display:inline-block}
+
+  @media (max-width:760px){
+    .wrap{padding:0 12px 60px}
+    h1{font-size:19px}
+    .frow{flex-direction:column;gap:6px}
+    .flabel{flex:none;padding-top:0}
+    .ev{grid-template-columns:64px 1fr}
+    .tcol{padding:11px 6px 11px 10px}
+    .tcol .t{font-size:15px}
+    .body{padding:10px 11px}
+    .match{font-size:14px}
+    .form{grid-template-columns:1fr}
+    .jumpbox{display:none}
+    .datenav{padding:9px}
+    .daychip{flex:0 0 66px;min-width:66px}
+  }
+  @media print{
+    body{background:#fff;color:#000}
+    .toolbar,.datenav,.panel,.addline,.act,.footer .src,.mask{display:none!important}
+    .ev{background:#fff;border-color:#bbb;break-inside:avoid}
+    .tcol{background:#f3f3f3}
+    .tour,.match,.tcol .t{color:#000}
+    .meta,.note,.sport,.sum-meta,.stat{color:#333}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo">🏅</div>
+        <div>
+          <h1>观赛日历 <small>体育赛事时间表 · 北京时间 · 每天一张观赛清单</small></h1>
+        </div>
+      </div>
+      <div class="toolbar">
+        <button class="btn ghost" id="btnTheme" title="切换深浅色">浅色</button>
+        <button class="btn ghost" id="btnToday" title="回到今天">今天</button>
+        <button class="btn ghost" id="btnPrint" title="打印/存为 PDF">打印清单</button>
+        <button class="btn ghost" id="btnExport" title="导出数据 JSON">导出</button>
+        <button class="btn ghost" id="btnImport" title="导入数据 JSON">导入</button>
+        <button class="btn primary" id="btnAdd">＋ 添加比赛</button>
+      </div>
+    </div>
+
+    <div class="datenav">
+      <button class="nav-arrow" id="prevDay" title="前一天（←）">‹</button>
+      <div class="daystrip" id="daystrip"></div>
+      <button class="nav-arrow" id="nextDay" title="后一天（→）">›</button>
+      <div class="jumpbox">
+        <input type="date" id="jumpDate" title="跳到任意日期" />
+      </div>
+    </div>
+  </header>
+
+  <div class="summary">
+    <div class="sum-title" id="sumTitle">—</div>
+    <div class="sum-meta" id="sumMeta"></div>
+    <div style="flex:1"></div>
+    <div id="sumStats" style="display:flex;gap:7px;flex-wrap:wrap"></div>
+  </div>
+
+  <section class="panel" aria-label="筛选">
+    <div class="frow">
+      <div class="flabel">体育项目</div>
+      <div class="fbody" id="sportChips"></div>
+    </div>
+    <div class="frow">
+      <div class="flabel">赛事</div>
+      <div class="fbody" id="eventChips"></div>
+    </div>
+    <div class="frow">
+      <div class="flabel">快速找</div>
+      <div class="fbody" style="gap:8px;align-items:center">
+        <input type="search" id="searchInput" placeholder="搜队名 / 选手 / 赛事，如 丁俊晖、中国女排" style="flex:1 1 260px;min-width:200px;background:var(--input-bg);border:1px solid var(--line);border-radius:9px;padding:7px 11px;font-size:12.5px;color:var(--txt)" />
+        <button class="toggle" id="tAllDays" aria-pressed="false"><span class="knob"></span>全部日期（含未来30天）</button>
+      </div>
+    </div>
+    <div class="frow">
+      <div class="flabel">只看</div>
+      <div class="fbody" style="gap:8px">
+        <button class="toggle gold" id="tChina" aria-pressed="false"><span class="knob"></span>只看中国</button>
+        <button class="toggle gold" id="tMedal" aria-pressed="false"><span class="knob"></span>只看金牌赛</button>
+        <div class="seg" id="stageSeg" title="按赛段筛选">
+          <button data-stage="all" class="on">全部赛段</button>
+          <button data-stage="final">决赛</button>
+          <button data-stage="semi">半决赛</button>
+          <button data-stage="quarter">1/4 决赛</button>
+          <button data-stage="round">资格/首轮</button>
+        </div>
+        <button class="toggle" id="tNoLate" aria-pressed="true"><span class="knob"></span>只看白天</button>
+        <span class="timewin" id="timewinBox">
+          <input type="range" id="winStart" min="0" max="12" step="1" value="6" title="作息起点" />
+          <b id="winStartTxt">06:00</b>
+          <span style="opacity:.5">→</span>
+          <input type="range" id="winEnd" min="12" max="23" step="1" value="23" title="作息终点" />
+          <b id="winEndTxt">23:00</b>
+        </span>
+        <button class="toggle" id="tFocus" aria-pressed="false" title="只显示我点亮的项目/赛事"><span class="knob"></span>只看我的关注</button>
+        <div class="seg" id="slotSeg" title="同一开赛时间只显示前几场，避免资格赛刷屏">
+          <button data-slot="2">每时段 2 场</button>
+          <button data-slot="3" class="on">每时段 3 场</button>
+          <button data-slot="5">每时段 5 场</button>
+          <button data-slot="0">全部</button>
+        </div>
+      </div>
+    </div>
+    <div class="hint" id="filterHint"></div>
+    <div class="legend">
+      <span><i class="sw" style="background:var(--gold)"></i>金牌赛/奖牌赛</span>
+      <span><i class="sw" style="background:var(--red)"></i>有中国运动员/队伍（CN 标记）</span>
+      <span><i class="sw" style="background:var(--orange)"></i>半决赛</span>
+      <span><i class="sw" style="background:var(--violet)"></i>1/4 决赛</span>
+      <span><i class="sw" style="background:var(--blue)"></i>资格赛/首轮</span>
+      <span><i class="sw" style="background:var(--orange)"></i>凌晨场（00:00–06:00）标「凌晨」</span>
+    </div>
+  </section>
+
+  <div class="list" id="list"></div>
+
+  <section class="cal">
+    <div class="sect-title" style="margin-top:26px"><b>近期大赛一览</b><span>· 远期赛事用来看“接下来有什么”</span></div>
+    <div class="cal-grid" id="calGrid"></div>
+  </section>
+
+  <div class="footer">
+    <div class="src">
+      <b>数据说明</b>：本表是手动维护的观赛清单，不是官方实时转播表；时间为北京时间，开赛时间与转播频道可能临时调整，<b>看赛前请以央视节目表 / 赛事官方为准</b>。
+      标注「参考」的场次来自公开赛程报道，具体桌号、频道以当日预告为准；「示例」表示占位样例，替换为真实场次即可。你的筛选设置、关注项目和手动添加的比赛只存在本机浏览器（localStorage）。
+      <div style="margin-top:6px">快捷键：← / → 切换日期，T 回到今天，N 添加比赛，F 只看中国，M 只看金牌赛，L 只看白天，X 切换深浅色。</div>
+    </div>
+    <div style="font-size:11px;color:var(--txt3);text-align:right">
+      <div id="dataStamp"></div>
+      <div style="margin-top:4px"><a class="linkbtn" href="https://sports.cctv.com/" target="_blank" rel="noreferrer">央视体育节目表 ↗</a></div>
+      <div><a class="linkbtn" href="https://www.olympics.com/zh/" target="_blank" rel="noreferrer">Olympics.com ↗</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- 添加 / 编辑 -->
+<div class="mask" id="mask">
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dlgTitle">
+    <h2 id="dlgTitle">添加比赛</h2>
+    <p class="sub">自己加一场：填完保存即可出现在当天清单里，并存入本机。</p>
+    <div class="form">
+      <div><label>日期 *</label><input type="date" id="fDate" /></div>
+      <div><label>开始时间 *（北京时间 HH:MM）</label><input type="time" id="fTime" /></div>
+      <div><label>体育项目 *</label><input type="text" id="fSport" list="sportList" placeholder="如 乒乓球 / 斯诺克 / 攀岩" /></div>
+      <div><label>赛事名称 *</label><input type="text" id="fTour" placeholder="如 世界青少年乒乓球锦标赛" /></div>
+      <div><label>赛段</label>
+        <select id="fStage">
+          <option value="">不标注</option>
+          <option>决赛</option><option>半决赛</option><option>1/4 决赛</option><option>1/8 决赛</option>
+          <option>小组赛</option><option>资格赛</option><option>首轮</option><option>第1轮</option><option>常规赛</option>
+        </select>
+      </div>
+      <div><label>是否产生金牌</label>
+        <select id="fMedal"><option value="no">否</option><option value="yes">是（标 🥇）</option></select>
+      </div>
+      <div><label>对阵 A（队/人）</label><input type="text" id="fA" placeholder="中国 / 上海海港 / 丁俊晖" /></div>
+      <div><label>对阵 B（可留空）</label><input type="text" id="fB" placeholder="日本 / 云南玉昆 / 待定" /></div>
+      <div><label>A 方代码（可选）</label><input type="text" id="fCodeA" maxlength="3" placeholder="CN / JP / GB" /></div>
+      <div><label>B 方代码（可选）</label><input type="text" id="fCodeB" maxlength="3" placeholder="CN / JP / GB" /></div>
+      <div class="full"><label>中国元素（有就勾选）</label>
+        <div class="checks">
+          <label><input type="checkbox" id="fCnA" /> A 方是中国队/中国选手</label>
+          <label><input type="checkbox" id="fCnB" /> B 方是中国队/中国选手</label>
+          <label><input type="checkbox" id="fCnNote" /> 有中国选手参加（其他情况）</label>
+        </div>
+      </div>
+      <div class="full"><label>观赛渠道</label><input type="text" id="fChan" placeholder="如 CCTV5 / CCTV5+ / CCTV16 / 央视频 / 咪咕 / 爱奇艺体育" /></div>
+      <div class="full"><label>备注</label><textarea id="fNote" placeholder="如 中国四线冲团体冠军；凌晨场建议回看"></textarea></div>
+    </div>
+    <div class="err" id="fErr"></div>
+    <div class="actions">
+      <div><button class="btn ghost" id="fDelete" style="color:#ff8fa0;display:none">删除这条</button></div>
+      <div class="right">
+        <button class="btn ghost" id="fCancel">取消</button>
+        <button class="btn primary" id="fSave">保存</button>
+      </div>
+    </div>
+  </div>
+</div>
+<datalist id="sportList"></datalist>
+<div class="toast" id="toast"></div>
+<input type="file" id="fileInput" accept="application/json,.json" style="display:none" />
+
+<script src="schedule.js"></script>
+<script>
+(function(){
+"use strict";
+
+/* ============================================================
+   1. 基础配置与数据
+   ============================================================ */
+const STORE = {
+  custom:  "gc_custom_events_v1",
+  focus:   "gc_focus_v1",
+  views:   "gc_views_v1",
+  hidden:  "gc_hidden_v1",
+  played:  "gc_played_v1"
+};
+const DATA_STAMP = "2026-11-23 20:45";   // 内置说明数据的时间，自动数据见下方 AUTO
+const AUTO = (typeof window !== "undefined" && window.SCHEDULE_DATA) ? window.SCHEDULE_DATA : null;
+const SPORTS = [
+  ["乒乓球","🏓"],["斯诺克","🎱"],["台球","🎳"],["跳水","💦"],["攀岩","🧗"],
+  ["游泳","🏊"],["篮球","🏀"],["足球","⚽"],["网球","🎾"],["羽毛球","🏸"],
+  ["冰雪","⛷️"],["田径","🏃"],["排球","🏐"],["格斗","🥊"],["其他","🎯"]
+];
+
+// 赛事大类（用于“赛事”筛选）
+const EVENTS = [
+  {key:"世青赛", label:"世界青少年乒乓球锦标赛", icon:"🏓"},
+  {key:"英锦赛", label:"斯诺克英国锦标赛", icon:"🎱"},
+  {key:"WTT总决赛", label:"WTT 香港总决赛", icon:"🏓"},
+  {key:"短池世锦赛", label:"世界短池游泳锦标赛", icon:"🏊"},
+  {key:"亚冠", label:"亚冠精英联赛", icon:"⚽"},
+  {key:"WCBA", label:"WCBA 女篮联赛", icon:"🏀"},
+  {key:"苏超", label:"苏格兰公开赛", icon:"🎱"},
+  {key:"足协杯", label:"中国足协杯", icon:"⚽"},
+  {key:"欧冠", label:"欧洲冠军联赛", icon:"⚽"},
+  {key:"冬奥会", label:"冬季奥运会", icon:"❄️"},
+  {key:"亚运会", label:"亚洲运动会", icon:"🌏"},
+  {key:"世界杯", label:"FIFA 世界杯", icon:"🏆"},
+  {key:"世锦赛", label:"世界锦标赛", icon:"🌍"}
+];
+
+/*
+  比赛数据（北京时间）
+  pairs: [{name, flag, cn}]   flag 用国旗 emoji；cn=true 表示中国队/中国选手/中国俱乐部
+  medal: true 表示本场产生金牌（标 🥇）
+  stage: 自由文本，会按关键字着色（决赛/半决赛/1/4决赛/资格赛/首轮/常规赛…）
+  src:   来源标签；"参考"=公开赛程报道，需赛前核对；"示例"=占位样例
+*/
+const SEED = [
+  /* ---------- 11/23 周一 ---------- */
+  {id:"s1123a", date:"2026-11-23", time:"19:30", sport:"篮球", tour:"WCBA 女篮联赛", stage:"常规赛", medal:false,
+   pairs:[{name:"山西竹叶青酒",code:"CN",cn:true},{name:"武汉盛帆黄鹤",code:"CN",cn:true}],
+   chan:["咪咕","直播吧"], cnNote:"全华班对决", src:"参考"},
+
+  {id:"s1123b", date:"2026-11-23", time:"23:00", sport:"乒乓球", tour:"世界青少年乒乓球锦标赛", stage:"决赛", medal:true,
+   pairs:[{name:"中国 U19 女团",code:"CN",cn:true},{name:"日本 U19 女团",code:"JP"}],
+   chan:["CCTV5","央视频","咪咕"], table:"T1", note:"团体决赛日四线冲冠，四场 23:00 同时开打", src:"参考",
+   srcUrl:"https://www.sctv.com/news/2124698132829704193"},
+
+  {id:"s1123c", date:"2026-11-23", time:"23:00", sport:"乒乓球", tour:"世界青少年乒乓球锦标赛", stage:"决赛", medal:true,
+   pairs:[{name:"中国 U19 男团",code:"CN",cn:true},{name:"中国台北 U19 男团",code:"TPE"}],
+   chan:["CCTV5","央视频","咪咕"], table:"T2", note:"温瑞博领衔", src:"参考"},
+
+  {id:"s1123d", date:"2026-11-23", time:"23:00", sport:"乒乓球", tour:"世界青少年乒乓球锦标赛", stage:"决赛", medal:true,
+   pairs:[{name:"中国 U15 女团",code:"CN",cn:true},{name:"日本 U15 女团",code:"JP"}],
+   chan:["CCTV5","央视频","咪咕"], table:"T3", note:"U15 组别同样冲击冠军", src:"参考"},
+
+  {id:"s1123e", date:"2026-11-23", time:"23:00", sport:"乒乓球", tour:"世界青少年乒乓球锦标赛", stage:"决赛", medal:true,
+   pairs:[{name:"中国 U15 男团",code:"CN",cn:true},{name:"日本 U15 男团",code:"JP"}],
+   chan:["CCTV5","央视频","咪咕"], table:"T4", note:"半决赛 3-2 险胜日本，决赛再战", src:"参考"},
+
+  /* ---------- 11/24 周二 ---------- */
+  {id:"s1124a", date:"2026-11-24", time:"20:15", sport:"足球", tour:"亚冠精英联赛", stage:"联赛阶段 第5轮", medal:false,
+   pairs:[{name:"上海海港",code:"CN",cn:true},{name:"武里南联",code:"TH"}],
+   chan:["爱奇艺体育","咪咕"], venue:"上海·浦东足球场", note:"海港本年度最后一个主场", src:"参考",
+   srcUrl:"https://www.fcshanghaiport.com/news/focus/15975.html"},
+
+  {id:"s1124b", date:"2026-11-24", time:"19:30", sport:"篮球", tour:"WCBA 女篮联赛", stage:"常规赛", medal:false,
+   pairs:[{name:"山西竹叶青酒",code:"CN",cn:true},{name:"武汉盛帆黄鹤",code:"CN",cn:true}],
+   chan:["咪咕"], src:"参考"},
+
+  {id:"s1124c", date:"2026-11-24", time:"22:30", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"资格赛 第3轮", medal:false,
+   pairs:[{name:"丁俊晖",code:"CN",cn:true},{name:"资格赛晋级者",code:"",cn:false}],
+   chan:["咪咕","CCTV5+"], note:"丁俊晖跌出前16，从资格赛打起（晚场，属熬夜场）", src:"参考",
+   srcUrl:"https://www.sohu.com/a/1104438145_653593"},
+
+  /* ---------- 11/25 周三（欧冠北京时间凌晨） ---------- */
+  {id:"s1125a", date:"2026-11-25", time:"04:00", sport:"足球", tour:"欧洲冠军联赛", stage:"联赛阶段", medal:false,
+   pairs:[{name:"皇家马德里",code:"ES",cn:false},{name:"埃因霍温",code:"NL"}],
+   chan:["爱奇艺体育","咪咕"], note:"凌晨场，默认被「只看白天」隐藏", src:"参考",
+   srcUrl:"https://w-zhibo8.com/ouguanbei/46829/"},
+
+  {id:"s1125b", date:"2026-11-25", time:"04:00", sport:"足球", tour:"欧洲冠军联赛", stage:"联赛阶段", medal:false,
+   pairs:[{name:"阿森纳",code:"GB",cn:false},{name:"多特蒙德",code:"DE"}],
+   chan:["爱奇艺体育","咪咕"], note:"凌晨场", src:"参考"},
+
+  {id:"s1125c", date:"2026-11-25", time:"04:00", sport:"足球", tour:"欧洲冠军联赛", stage:"联赛阶段", medal:false,
+   pairs:[{name:"曼城",code:"GB",cn:false},{name:"那不勒斯",code:"IT"}],
+   chan:["爱奇艺体育","咪咕"], note:"凌晨场", src:"参考"},
+
+  /* ---------- 11/26 周四 ---------- */
+  {id:"s1126a", date:"2026-11-26", time:"19:35", sport:"篮球", tour:"CBA 联赛", stage:"常规赛", medal:false,
+   pairs:[{name:"北京首钢",code:"CN",cn:true},{name:"福建浔兴",code:"CN",cn:true}],
+   chan:["CCTV5","咪咕"], note:"示例场次：以 CBA 官方赛程为准", src:"示例"},
+
+  {id:"s1126b", date:"2026-11-26", time:"22:30", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"资格赛 第4轮", medal:false,
+   pairs:[{name:"中国军团多线出战",code:"CN",cn:true},{name:"资格赛对手",code:"",cn:false}],
+   chan:["咪咕"], note:"资格赛收官，争夺 32 个正赛席位（示例场次）", src:"示例"},
+
+  /* ---------- 11/27 周五 ---------- */
+  {id:"s1127a", date:"2026-11-27", time:"19:35", sport:"足球", tour:"中超联赛", stage:"第30轮", medal:false,
+   pairs:[{name:"待定",code:"",cn:false},{name:"待定",code:"",cn:false}],
+   chan:["CCTV5"], note:"示例：2026 中超末轮已于 11/8 前后结束，此条仅演示“无中国元素/待定”样式，可删除", src:"示例"},
+
+  {id:"s1127b", date:"2026-11-27", time:"20:00", sport:"台球", tour:"中式台球国际大师赛", stage:"1/4 决赛", medal:false,
+   pairs:[{name:"中国选手",code:"CN",cn:true},{name:"外籍选手",code:"WORLD",cn:false}],
+   chan:["央视频"], note:"示例场次：演示“1/4 决赛”标注", src:"示例"},
+
+  /* ---------- 11/28 周六 ---------- */
+  {id:"s1128a", date:"2026-11-28", time:"13:00", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"正赛 首轮", medal:false,
+   pairs:[{name:"马克·塞尔比",code:"GB",cn:false},{name:"资格赛晋级者",code:"",cn:false}],
+   chan:["咪咕"], note:"卫冕冠军开杆（第50届英锦赛首个比赛日）", src:"参考",
+   srcUrl:"https://www.yorkshire.com/york/inspiration/sport/york-barbican-uk-championship-2026-schedule"},
+
+  {id:"s1128b", date:"2026-11-28", time:"13:00", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"正赛 首轮", medal:false,
+   pairs:[{name:"马克·威廉姆斯",code:"GB",cn:false},{name:"资格赛晋级者",code:"",cn:false}],
+   chan:["咪咕"], src:"参考"},
+
+  {id:"s1128c", date:"2026-11-28", time:"19:00", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"正赛 首轮", medal:false,
+   pairs:[{name:"凯伦·威尔逊",code:"GB",cn:false},{name:"资格赛晋级者",code:"",cn:false}],
+   chan:["咪咕"], src:"参考"},
+
+  {id:"s1128d", date:"2026-11-28", time:"19:00", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"正赛 首轮", medal:false,
+   pairs:[{name:"常冰玉",code:"CN",cn:true},{name:"资格赛晋级者",code:"",cn:false}],
+   chan:["咪咕","CCTV5+"], note:"中国选手首日亮相", src:"参考"},
+
+  /* ---------- 11/29 周日 ---------- */
+  {id:"s1129a", date:"2026-11-29", time:"19:00", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"正赛 首轮", medal:false,
+   pairs:[{name:"奥沙利文",code:"GB",cn:false},{name:"资格赛晋级者",code:"",cn:false}],
+   chan:["咪咕"], note:"火箭、特鲁姆普、罗伯逊同日出战", src:"参考"},
+
+  {id:"s1129b", date:"2026-11-29", time:"19:00", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"正赛 首轮", medal:false,
+   pairs:[{name:"贾德·特鲁姆普",code:"GB",cn:false},{name:"资格赛晋级者",code:"",cn:false}],
+   chan:["咪咕"], src:"参考"},
+
+  {id:"s1129c", date:"2026-11-29", time:"21:00", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"正赛 首轮", medal:false,
+   pairs:[{name:"尼尔·罗伯逊",code:"AU",cn:false},{name:"资格赛晋级者",code:"",cn:false}],
+   chan:["咪咕"], src:"参考"},
+
+  /* ---------- 11/30 周一 ---------- */
+  {id:"s1130a", date:"2026-11-30", time:"19:00", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"正赛 首轮", medal:false,
+   pairs:[{name:"吴宜泽",code:"CN",cn:true},{name:"资格赛晋级者",code:"",cn:false}],
+   chan:["咪咕","CCTV5+"], note:"中国小将登场", src:"参考"},
+
+  /* ---------- 12/1 周二 ---------- */
+  {id:"s1201a", date:"2026-12-01", time:"10:00", sport:"游泳", tour:"世界短池游泳锦标赛", stage:"预赛", medal:false,
+   pairs:[{name:"中国游泳队",code:"CN",cn:true},{name:"各国选手",code:"WORLD",cn:false}],
+   chan:["CCTV5","央视频"], venue:"北京·国家游泳中心（水立方）",
+   note:"短池世锦赛 12/1–12/6 在北京举行，预赛上午、决赛晚间", src:"参考",
+   srcUrl:"http://www.centv.cn/p/600052.html"},
+
+  {id:"s1201b", date:"2026-12-01", time:"19:00", sport:"游泳", tour:"世界短池游泳锦标赛", stage:"决赛", medal:true,
+   pairs:[{name:"中国游泳队",code:"CN",cn:true},{name:"各国选手",code:"WORLD",cn:false}],
+   chan:["CCTV5","央视频"], venue:"北京·国家游泳中心（水立方）",
+   note:"晚间半决赛/决赛，多项金牌产生（首日项目以官方赛程为准）", src:"参考"},
+
+  {id:"s1201c", date:"2026-12-01", time:"19:00", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"正赛 首轮", medal:false,
+   pairs:[{name:"赵心童",code:"CN",cn:true},{name:"资格赛晋级者",code:"",cn:false}],
+   chan:["咪咕","CCTV5+"], note:"同日肖国栋登场", src:"参考"},
+
+  /* ---------- 12/6 周日 ---------- */
+  {id:"s1206a", date:"2026-12-06", time:"19:35", sport:"足球", tour:"中国足协杯", stage:"决赛", medal:true,
+   pairs:[{name:"上海海港",code:"CN",cn:true},{name:"云南玉昆",code:"CN",cn:true}],
+   chan:["CCTV5","央视频"], venue:"苏州奥体中心", note:"足协杯冠军战；海港冲击赛季双冠", src:"参考",
+   srcUrl:"https://sports.cctv.com/2026/11/20/PHOA3skOXN3qw74fmHGp51CL261120.shtml"},
+
+  {id:"s1206b", date:"2026-12-06", time:"20:00", sport:"斯诺克", tour:"斯诺克英国锦标赛", stage:"决赛", medal:true,
+   pairs:[{name:"决赛选手 A",code:"",cn:false},{name:"决赛选手 B",code:"",cn:false}],
+   chan:["咪咕","CCTV5+"], note:"英锦赛收官日决赛（19局10胜分两个阶段）", src:"参考"},
+
+  /* ---------- 12/9 周三 ---------- */
+  {id:"s1209a", date:"2026-12-09", time:"13:00", sport:"乒乓球", tour:"WTT 香港总决赛", stage:"小组赛", medal:false,
+   pairs:[{name:"国乒选手",code:"CN",cn:true},{name:"外协选手",code:"WORLD",cn:false}],
+   chan:["CCTV5","央视频"], venue:"香港·启德体艺馆",
+   note:"WTT 年度收官战 12/9–12/13，国乒 4 男 7 女入围单打（首日桌次以官方为准）", src:"参考",
+   srcUrl:"https://news.ifeng.com/c/8yIASI2kiBE"},
+
+  /* ---------- 12/14 周一 ---------- */
+  {id:"s1214a", date:"2026-12-14", time:"19:00", sport:"斯诺克", tour:"苏格兰公开赛", stage:"首轮", medal:false,
+   pairs:[{name:"赵心童",code:"CN",cn:true},{name:"罗比·威廉姆斯",code:"GB",cn:false}],
+   chan:["咪咕"], venue:"苏格兰·爱丁堡", note:"苏格兰公开赛 12/14–12/20，首轮为 7 局 4 胜", src:"参考",
+   srcUrl:"https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c"},
+
+  /* ---------- 12/20 周日 ---------- */
+  {id:"s1220a", date:"2026-12-20", time:"22:00", sport:"斯诺克", tour:"苏格兰公开赛", stage:"决赛", medal:true,
+   pairs:[{name:"决赛选手 A",code:"",cn:false},{name:"决赛选手 B",code:"",cn:false}],
+   chan:["咪咕"], note:"苏格兰公开赛收官（决赛日时间以官方为准）", src:"参考"}
+];
+
+// 近期大赛（长期一览，不参与当天筛选）
+const MAJORS = [
+  {name:"米兰-科尔蒂纳冬奥会", sport:"冰雪", start:"2026-02-06", end:"2026-02-22", place:"意大利", note:"116 金，已结束"},
+  {name:"美加墨世界杯", sport:"足球", start:"2026-06-11", end:"2026-07-19", place:"美/加/墨", note:"48 队，已结束"},
+  {name:"爱知·名古屋亚运会", sport:"综合", start:"2026-09-19", end:"2026-10-04", place:"日本", note:"468–469 金，已结束"},
+  {name:"世界短池游泳锦标赛", sport:"游泳", start:"2026-12-01", end:"2026-12-06", place:"北京·水立方", note:"CCTV5/央视频"},
+  {name:"WTT 香港总决赛", sport:"乒乓球", start:"2026-12-09", end:"2026-12-13", place:"香港·启德", note:"赛季收官战"},
+  {name:"世界游泳锦标赛", sport:"游泳", start:"2027-07-16", end:"2027-08-01", place:"布达佩斯", note:"待官方最终确认"}
+];
+
+// 搜索用别名：用户常用简称 -> 补进可搜文本
+const SEARCH_ALIAS = {
+  "世界青少年乒乓球锦标赛":"世青赛 青少年乒乓 国乒 乒乓球",
+  "斯诺克英国锦标赛":"英锦赛 英国锦标赛 斯诺克 台球",
+  "斯诺克苏格兰公开赛":"苏格兰公开赛 斯诺克 台球",
+  "斯诺克英国锦标赛资格赛":"英锦赛 资格赛 丁俊晖",
+  "WTT 香港总决赛":"WTT总决赛 乒乓球 国乒 香港",
+  "世界短池游泳锦标赛":"短池世锦赛 游泳 水立方",
+  "亚冠精英联赛":"亚冠 上海海港 足球",
+  "WCBA 女篮联赛":"WCBA 女篮 篮球",
+  "WCBA女篮联赛":"WCBA 女篮 篮球",
+  "CBA 联赛":"CBA 男篮 篮球",
+  "中国足协杯":"足协杯 足球 上海海港 云南玉昆",
+  "欧洲冠军联赛":"欧冠 足球",
+  "冬季奥林匹克运动会":"冬奥会 冬奥 冰雪",
+  "亚洲运动会":"亚运会 亚运",
+  "FIFA 世界杯":"世界杯 足球"
+};
+
+/* ============================================================
+   2. 工具函数
+   ============================================================ */
+const $ = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> Array.from((r||document).querySelectorAll(s));
+const pad = n=> String(n).padStart(2,"0");
+const fmtDate = d=> d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const parseDate = s=>{ const [y,m,d]=s.split("-").map(Number); return new Date(y,m-1,d); };
+const addDays = (d,n)=>{ const x=new Date(d.getTime()); x.setDate(x.getDate()+n); return x; };
+const WEEK = ["周日","周一","周二","周三","周四","周五","周六"];
+const sameDay = (a,b)=> a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth()&&a.getDate()===b.getDate();
+const esc = s=> String(s==null?"":s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const toMin = t=>{ const m=/^(\d{1,2}):(\d{2})$/.exec(t||""); return m? (+m[1])*60+(+m[2]) : -1; };
+const fmtMin = m=> pad(Math.floor(m/60))+":"+pad(m%60);
+const uid = ()=> "u"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const loadLS = (k,def)=>{ try{ const v=localStorage.getItem(k); return v? JSON.parse(v): def; }catch(e){ return def; } };
+const saveLS = (k,v)=>{ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} };
+
+function stageClass(stage, medal){
+  const s = stage||"";
+  if(medal) return "st-gold";
+  if(/半决赛/.test(s)) return "st-semi";
+  if(/1\/4|四分之一/.test(s)) return "st-quarter";
+  if(/决赛/.test(s)) return "st-final";
+  if(/资格|首轮|第\d+轮|预赛|1\/8/.test(s)) return "st-round";
+  if(/常规赛|联赛|小组|阶段/.test(s)) return "st-league";
+  return "st-group";
+}
+function stageKey(stage){
+  const s=stage||"";
+  if(/半决赛/.test(s)) return "semi";
+  if(/1\/4|四分之一/.test(s)) return "quarter";
+  if(/资格|首轮|第\d+轮|预赛|1\/8/.test(s)) return "round";
+  if(/决赛/.test(s)) return "final";
+  return "other";
+}
+const sportIcon = sp => (SPORTS.find(x=>x[0]===sp)||["","🎯"])[1];
+const EVENTS_MAP = {}; EVENTS.forEach(e=>EVENTS_MAP[e.key]=e);
+const eventMeta = tour => EVENTS.find(e=> tour && tour.indexOf(e.key)>=0) || null;
+
+function isChina(ev){
+  if(ev.cnNote) return true;
+  return (ev.pairs||[]).some(p=>p && p.cn);
+}
+function hasPair(ev){
+  return (ev.pairs||[]).filter(p=>p && p.name && p.name!=="待定" && p.name!=="").length>0;
+}
+
+/* ============================================================
+   3. 状态
+   ============================================================ */
+const S = {
+  today: parseDate(fmtDate(new Date())),
+  date: parseDate(fmtDate(new Date())),
+  sports: new Set(),
+  events: new Set(),
+  stage: "all",
+  china: false,
+  medal: false,
+  noLate: true,
+  winStart: 6*60,
+  winEnd: 23*60,
+  focusOnly: false,
+  q: "",
+  allDays: false,
+  slotLimit: 3,
+  theme: "dark",
+  focus: new Set(loadLS(STORE.focus, [])),
+  hidden: new Set(loadLS(STORE.hidden, [])),
+  played: new Set(loadLS(STORE.played, []))
+};
+(function restoreViews(){
+  const v = loadLS(STORE.views, null);
+  if(!v) return;
+  if(Array.isArray(v.sports)) S.sports = new Set(v.sports);
+  if(Array.isArray(v.events)) S.events = new Set(v.events);
+  if(v.stage) S.stage = v.stage;
+  S.china = !!v.china; S.medal = !!v.medal;
+  if(typeof v.noLate === "boolean") S.noLate = v.noLate;
+  if(typeof v.winStart === "number") S.winStart = v.winStart;
+  if(typeof v.winEnd === "number") S.winEnd = v.winEnd;
+  S.focusOnly = !!v.focusOnly;
+  S.allDays = !!v.allDays;
+  S.q = v.q || "";
+  if(typeof v.slotLimit === "number") S.slotLimit = v.slotLimit;
+  if(v.theme === "light" || v.theme === "dark") S.theme = v.theme;
+})();
+function persistViews(){
+  saveLS(STORE.views,{
+    sports:[...S.sports], events:[...S.events], stage:S.stage,
+    china:S.china, medal:S.medal, noLate:S.noLate,
+    winStart:S.winStart, winEnd:S.winEnd, focusOnly:S.focusOnly,
+    allDays:S.allDays, q:S.q, slotLimit:S.slotLimit, theme:S.theme
+  });
+}
+const THEME_KEY = "gc_theme_v1";
+function themeFromUrl(){
+  const m = /[#&?]theme=(light|dark)/.exec(location.hash || "");
+  if(m) return m[1];
+  try{ const q = new URLSearchParams(location.search); const v = q.get("theme"); if(v==="light"||v==="dark") return v; }catch(e){}
+  return null;
+}
+function applyTheme(t, persist){
+  S.theme = (t === "light") ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", S.theme);
+  const btn = $("#btnTheme");
+  if(btn){
+    btn.textContent = S.theme === "light" ? "深色" : "浅色";
+    btn.title = S.theme === "light" ? "切换到深色版本" : "切换到浅色版本";
+  }
+  // 地址栏保留 theme，复制链接时主题跟着走（不动 date 参数）
+  try{
+    const base = location.pathname + (location.search || "");
+    history.replaceState(null, "", base + "#date=" + fmtDate(S.date) + "&theme=" + S.theme);
+  }catch(e){}
+  if(persist){
+    try{ localStorage.setItem(THEME_KEY, S.theme); }catch(e){}
+    persistViews();
+  }
+}
+function initTheme(){
+  let saved = null;
+  try{ saved = localStorage.getItem(THEME_KEY); }catch(e){}
+  const url = themeFromUrl();
+  let t = url || saved;
+  if(!t){
+    // 没存过也没指定：跟随系统
+    try{ t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"; }catch(e){ t = "dark"; }
+  }
+  applyTheme(t, false);
+}
+
+let CUSTOM = loadLS(STORE.custom, []);
+const AUTO_EVENTS = AUTO && Array.isArray(AUTO.events) ? AUTO.events : [];
+function allEvents(){
+  if(!AUTO_EVENTS.length) return SEED.concat(CUSTOM);
+  // 自动数据覆盖同一天同一时间的兜底条目；用户自己加的永远保留
+  const autoKeys = {};
+  AUTO_EVENTS.forEach(e=>{ autoKeys[e.date+"|"+(e.time||"")] = 1; });
+  // 有自动数据时：去掉同时间的兜底条目，也去掉纯占位的「示例」条目
+  const seedLeft = SEED.filter(e=>!autoKeys[e.date+"|"+(e.time||"")] && e.src !== "示例");
+  return AUTO_EVENTS.concat(seedLeft, CUSTOM);
+}
+
+/* ============================================================
+   4. 日期栏
+   ============================================================ */
+function dayStats(dateStr){
+  const list = allEvents().filter(e=>e.date===dateStr);
+  return {
+    total: list.length,
+    gold: list.filter(e=>e.medal).length,
+    china: list.filter(isChina).length
+  };
+}
+function renderDaystrip(){
+  const strip = $("#daystrip");
+  const start = addDays(S.date, -6);
+  let html = "";
+  for(let i=0;i<13;i++){
+    const d = addDays(start,i);
+    const ds = fmtDate(d);
+    const st = dayStats(ds);
+    const cls = ["daychip"];
+    if(sameDay(d,S.today)) cls.push("is-today");
+    if(sameDay(d,S.date)) cls.push("is-active");
+    const pips = st.gold>0 ? '<i class="pip-gold"></i>'.repeat(Math.min(3,st.gold)) : "";
+    html += '<button class="'+cls.join(" ")+'" data-date="'+ds+'" title="'+ds+' '+WEEK[d.getDay()]+
+      ' · '+st.total+' 场'+(st.gold?' · '+st.gold+' 金':'')+'">'+
+      '<div class="dw">'+(sameDay(d,S.today)?"今天":WEEK[d.getDay()])+'</div>'+
+      '<div class="dn">'+d.getDate()+'</div>'+
+      '<div class="dm">'+(st.total? st.total+" 场":"—")+'</div>'+
+      '<div class="pips">'+pips+'</div></button>';
+  }
+  strip.innerHTML = html;
+  $("#jumpDate").value = fmtDate(S.date);
+}
+function goDate(d){
+  S.date = parseDate(fmtDate(d));
+  try{ history.replaceState(null,"","#date="+fmtDate(S.date)); }catch(e){}
+  renderDaystrip();
+  render();
+}
+function dateFromHash(){
+  const m = /^#date=(\d{4}-\d{2}-\d{2})$/.exec(location.hash||"");
+  return m ? parseDate(m[1]) : null;
+}
+
+/* ============================================================
+   5. 筛选
+   ============================================================ */
+function baseFiltered(){
+  const multi = !!(S.q || S.allDays);
+  const from = fmtDate(S.date);
+  const toDate = addDays(S.date, 30);
+  const to = fmtDate(toDate);
+  const q = (S.q||"").trim().toLowerCase();
+  return allEvents().filter(ev=>{
+    if(S.hidden.has(ev.id)) return false;
+    if(multi){
+      if(ev.date < from || ev.date > to) return false;
+      if(q){
+        const meta = eventMeta(ev.tour);
+        const hay = [ev.sport, ev.tour, ev.stage, ev.note, (ev.chan||[]).join(" "),
+          SEARCH_ALIAS[ev.tour]||"", meta ? meta.label+" "+meta.key : "",
+          (ev.pairs||[]).map(p=>p&&p.name).join(" ")].join(" ").toLowerCase();
+        if(hay.indexOf(q)<0) return false;
+      }
+    }else if(ev.date!==from){
+      return false;
+    }
+    if(S.sports.size && !S.sports.has(ev.sport)) return false;
+    if(S.events.size){
+      const meta = eventMeta(ev.tour);
+      if(!meta || !S.events.has(meta.key)) return false;
+    }
+    if(S.china && !isChina(ev)) return false;
+    if(S.medal && !ev.medal) return false;
+    if(S.stage!=="all" && stageKey(ev.stage)!==S.stage) return false;
+    if(S.noLate){
+      const m = toMin(ev.time);
+      if(m < S.winStart || m >= S.winEnd) return false;
+    }
+    if(S.focusOnly){
+      const meta = eventMeta(ev.tour);
+      if(!S.focus.has("sport:"+ev.sport) && !(meta && S.focus.has("event:"+meta.key))) return false;
+    }
+    return true;
+  }).sort((a,b)=>{
+    const d = String(a.date+ " " +a.time).localeCompare(String(b.date+" "+b.time));
+    return d!==0? d : String(a.id).localeCompare(String(b.id));
+  });
+}
+
+function renderChips(){
+  const multi = !!(S.q || S.allDays);
+  const from = fmtDate(S.date);
+  const to = fmtDate(addDays(S.date, 30));
+  // 项目 / 赛事数量：多日视图统计整个窗口
+  const source = allEvents().filter(e=> multi ? (e.date>=from && e.date<=to) : e.date===fmtDate(S.date));
+  const sportCount = {};
+  source.forEach(e=>{ sportCount[e.sport]=(sportCount[e.sport]||0)+1; });
+  const used = SPORTS.filter(s=>sportCount[s[0]]>0 || S.sports.has(s[0]));
+  $("#sportChips").innerHTML = used.map(([name,icon])=>{
+    const on = S.sports.has(name)?" on":"";
+    const cnt = sportCount[name]||0;
+    const fav = S.focus.has("sport:"+name) ? "★" : "";
+    return '<button class="chip'+on+'" data-kind="sport" data-val="'+esc(name)+'" title="点击筛选；双击加关注">'+
+      (icon?icon+" ":"")+esc(name)+' <span class="cnt">'+(cnt||"")+'</span>'+
+      (fav?'<span class="fav" style="color:var(--gold)">'+fav+'</span>':'')+'</button>';
+  }).join("");
+  if(!used.length){
+    $("#sportChips").innerHTML = '<span class="hint" style="padding-top:4px">'+(multi?"未来 30 天没有可筛选的项目":"这一天还没有录入比赛，先添加一场，或换个日期。")+'</span>';
+  }
+
+  // 赛事
+  const evCount = {};
+  source.forEach(e=>{ const m=eventMeta(e.tour); if(m) evCount[m.key]=(evCount[m.key]||0)+1; });
+  S.events.forEach(k=>{ if(!evCount[k]) evCount[k]=0; });
+  $("#eventChips").innerHTML = Object.keys(evCount).map(k=>{
+    const m = EVENTS_MAP[k]; if(!m) return "";
+    const on = S.events.has(k)?" on":"";
+    const fav = S.focus.has("event:"+k) ? "★" : "";
+    return '<button class="chip'+on+'" data-kind="event" data-val="'+k+'" title="点击筛选；双击加关注">'+
+      m.icon+" "+esc(m.label)+' <span class="cnt">'+(evCount[k]||"")+'</span>'+
+      (fav?'<span class="fav" style="color:var(--gold)">'+fav+'</span>':'')+'</button>';
+  }).join("");
+}
+
+/* ============================================================
+   6. 渲染清单
+   ============================================================ */
+function relLabel(d){
+  const t = parseDate(fmtDate(S.today));
+  const diff = Math.round((d-t)/86400000);
+  if(diff===0) return "今天";
+  if(diff===1) return "明天";
+  if(diff===-1) return "昨天";
+  return (diff>0?"+"+diff:"") + " 天";
+}
+function flagBadge(p){
+  if(!p) return "";
+  const code = p.cn ? "CN" : (p.code||"");
+  if(!code) return "";
+  return '<span class="fbadge'+(p.cn?" cn":"")+'" title="'+esc(code)+'">'+esc(code)+'</span>';
+}
+function pairHTML(p, forceCn){
+  if(!p) return "";
+  const isTBD = !p.name || p.name==="待定";
+  const fl = isTBD ? "" : flagBadge(p);
+  const cls = (p.cn||forceCn) && !isTBD ? " cn":"";
+  return '<span class="side'+cls+'">'+fl+esc(p.name||"待定")+'</span>';
+}
+function evHTML(ev){
+  const now = new Date();
+  const startM = toMin(ev.time);
+  const isToday = ev.date===fmtDate(now);
+  const nowM = now.getHours()*60+now.getMinutes();
+  const live = isToday && nowM>=startM && nowM<startM+150;
+  const evDate = parseDate(ev.date);
+  const todayD = parseDate(fmtDate(now));
+  const past = evDate < todayD || (isToday && nowM>startM+150);
+  const gold = !!ev.medal;
+  const cn = isChina(ev);
+  const moon = startM < 6*60;
+  const cls = ["ev"];
+  if(gold) cls.push("is-gold");
+  if(past) cls.push("is-past");
+  if(ev.src==="示例") cls.push("is-custom");
+
+  const stageTag = ev.stage? '<span class="stage '+stageClass(ev.stage,ev.medal)+'">'+esc(ev.stage)+'</span>':"";
+  const medalTag = gold? '<span class="medal">🥇 金牌赛</span>':"";
+  const cnTag = cn? '<span class="cnbadge"><b class="cnpill">CN</b> 中国选手'+(ev.cnNote?' · '+esc(ev.cnNote):'')+'</span>':"";
+  const pairs = ev.pairs||[];
+  let match;
+  if(pairs.length>=2){
+    match = pairHTML(pairs[0]) + '<span class="vs">VS</span>' + pairHTML(pairs[1]);
+  }else if(pairs.length===1){
+    match = pairHTML(pairs[0]);
+  }else{
+    match = '<span class="side">待定</span>';
+  }
+  const chans = (ev.chan||[]).map(c=>{
+    const isCCTV = /^CCTV|央视频|央视/.test(c);
+    return '<span class="chan'+(isCCTV?" cctv":"")+'">'+esc(c)+'</span>';
+  }).join("");
+  const srcTag = (!ev.source && ev.src)? '<span class="sport" style="background:none;padding-left:0;color:var(--txt3)">'+esc(ev.src)+'</span>':"";
+  const autoTag = ev.source==="wpbsacn" ? '<span class="autotag">自动·WPBSA</span>' : (ev.source==="sofascore" ? '<span class="autotag">自动·Sofascore</span>' : "");
+  const tableTag = ev.table? '<span>桌号 '+esc(ev.table)+'</span>':"";
+  const venueTag = ev.venue? '<span>'+esc(ev.venue)+'</span>':"";
+
+  const note = ev.note? '<div class="note">'+esc(ev.note)+'</div>':"";
+  const srcLink = ev.srcUrl? '<div class="notesub">来源：<a href="'+esc(ev.srcUrl)+'" target="_blank" rel="noreferrer">'+(ev.source==='wpbsacn'?'WPBSA 中文赛程页':(ev.source==='zhibo8'?'直播吧赛程':'公开赛程报道'))+' ↗</a>（赛前请核对）</div>':"";
+
+  const acts = '<span class="act">'+
+    '<button data-act="played" data-id="'+ev.id+'" title="标记看过 / 取消">'+(S.played.has(ev.id)?"✓":"○")+'</button>'+
+    (ev.custom? '<button data-act="edit" data-id="'+ev.id+'" title="编辑">改</button>'+
+      '<button data-act="del" data-id="'+ev.id+'" title="删除">删</button>':"")+
+    '</span>';
+
+  return '<article class="'+cls.join(" ")+'" data-id="'+ev.id+'">'+
+    '<div class="tcol"><div class="t">'+esc(ev.time)+'</div>'+
+      (moon?'<div class="nighttag" title="凌晨场，只看白天会隐藏">凌晨</div>':"")+
+      (live?'<div class="live">LIVE</div>':"")+
+      (past&&!live?'<div class="dur end">已结束</div>':"")+
+      (S.played.has(ev.id)?'<div class="dur seen" style="color:var(--green)">已看</div>':"")+
+    '</div>'+
+    '<div class="body">'+
+      '<div class="evhead">'+
+        '<span class="sport">'+(sportIcon(ev.sport)?sportIcon(ev.sport)+" ":"")+esc(ev.sport)+'</span>'+
+        '<span class="tour">'+esc(ev.tour)+'</span>'+
+        medalTag+stageTag+cnTag+
+      '</div>'+
+      '<div class="match">'+match+'</div>'+
+      '<div class="meta">'+chans+
+        (tableTag?'<span class="dot">·</span>'+tableTag:"")+
+        (venueTag?'<span class="dot">·</span>'+venueTag:"")+
+        autoTag+'<span class="dot">·</span>'+srcTag+
+        acts+
+      '</div>'+
+      note+srcLink+
+    '</div></article>';
+}
+function sectionOf(t){ const m=toMin(t); if(m<12*60) return ["morning","上午"]; if(m<18*60) return ["afternoon","下午"]; if(m<23*60) return ["evening","晚上"]; return ["latenight","深夜 / 凌晨"]; }
+
+function render(){
+  renderChips();
+  const list = baseFiltered();
+  const multi = !!(S.q || S.allDays);
+  const allDay = allEvents().filter(e=>e.date===fmtDate(S.date));
+
+  if(multi){
+    $("#sumTitle").textContent = S.q ? ("搜索「"+S.q+"」") : "未来 30 天一览";
+    $("#sumMeta").innerHTML = '<span class="rel">'+fmtDate(S.date)+' 起 30 天</span>'+
+      '<span style="color:var(--txt3)"> · 跨天找场次</span>';
+    $("#sumStats").innerHTML =
+      '<span class="stat">命中 <b>'+list.length+'</b> 场</span>'+
+      '<span class="stat g">🥇 <b>'+list.filter(e=>e.medal).length+'</b> 金牌赛</span>'+
+      '<span class="stat r"><b class="cnpill">CN</b> <b>'+list.filter(isChina).length+'</b> 场有中国</span>';
+  }else{
+    $("#sumTitle").textContent = fmtDate(S.date).replace(/-/g," / ")+" "+WEEK[S.date.getDay()];
+    $("#sumMeta").innerHTML = '<span class="rel">'+relLabel(S.date)+'</span>';
+    $("#sumStats").innerHTML =
+      '<span class="stat">共 <b>'+allDay.length+'</b> 场</span>'+
+      '<span class="stat g">🥇 <b>'+allDay.filter(e=>e.medal).length+'</b> 金牌赛</span>'+
+      '<span class="stat r"><b class="cnpill">CN</b> <b>'+allDay.filter(isChina).length+'</b> 场有中国</span>'+
+      (list.length!==allDay.length? '<span class="stat">筛选后 <b>'+list.length+'</b> 场</span>':"");
+  }
+
+  // 筛选提示
+  const bits = [];
+  if(S.q) bits.push("搜索："+S.q);
+  if(S.allDays) bits.push("含未来 30 天");
+  if(S.sports.size) bits.push("项目："+[...S.sports].join("、"));
+  if(S.events.size) bits.push("赛事："+[...S.events].map(k=>EVENTS_MAP[k]?EVENTS_MAP[k].label:k).join("、"));
+  if(S.china) bits.push("只看中国");
+  if(S.medal) bits.push("只看金牌赛");
+  if(S.stage!=="all"){ const map={final:"决赛",semi:"半决赛",quarter:"1/4决赛",round:"资格/首轮"}; bits.push("赛段："+(map[S.stage]||S.stage)); }
+  if(S.noLate) bits.push("只看白天（"+fmtMin(S.winStart)+"–"+fmtMin(S.winEnd)+"）");
+  if(S.focusOnly) bits.push("只看我的关注");
+  if(S.hidden.size) bits.push("已隐藏 "+S.hidden.size+" 场");
+  $("#filterHint").innerHTML = bits.length
+    ? '当前筛选：'+bits.map(esc).join(' <span style="opacity:.4">·</span> ')+' <button class="linkbtn" data-act="clearfilters" style="margin-left:6px;background:none">恢复全部</button>'+(S.q?' <button class="linkbtn" data-act="clearsearch" style="background:none">清空搜索</button>':"")+(S.focus.size?' <button class="linkbtn" data-act="clearfocus" style="background:none">清空★关注</button>':"")
+    : '未加筛选，显示当天全部比赛。点一下项目/赛事＝只看它，再点取消；双击＝加★关注。'+(S.focus.size?' <button class="linkbtn" data-act="clearfocus" style="background:none">清空★关注（'+S.focus.size+'）</button>':"");
+
+  // 列表
+  const box = $("#list");
+  if(!list.length){
+    const dayHas = allDay.length>0;
+    box.innerHTML = '<div class="empty"><div class="ico">'+(dayHas?"?":"🗓️")+'</div>'+
+      '<h3>'+(multi?"没有找到匹配的场次":(dayHas?"当天有比赛，但被筛选条件挡住了":"这天还没有录入比赛"))+'</h3>'+
+      '<p>'+(multi?"换个关键词（队名、选手名、赛事名），或点「清空搜索」清掉条件。":(dayHas?"放宽条件试试：关掉「只看中国/只看金牌赛」，或把「只看白天」暂时取消。":"可以手动添加一场，或导入自己的赛程 JSON。"))+'</p>'+
+      (multi?'<button class="btn ghost" data-act="clearsearch">清空搜索</button>':(dayHas?'<button class="btn ghost" data-act="clearfilters">清除全部筛选</button>':'<button class="btn primary" data-act="add">＋ 添加这场比赛</button>'))+
+      '</div>'+
+      '<div class="addline"><div class="line"></div><button class="addbtn" data-act="add">＋ 添加比赛</button><div class="line"></div></div>';
+    renderMajors();
+    return;
+  }
+
+  let html = "";
+  if(multi){
+    const byDate = {};
+    list.forEach(e=>{ (byDate[e.date]=byDate[e.date]||[]).push(e); });
+    Object.keys(byDate).sort().forEach(ds=>{
+      const d = parseDate(ds);
+      const head = ds.replace(/-/g," / ")+" "+WEEK[d.getDay()]+(sameDay(d,S.today)?" · 今天":" · "+relLabel(d));
+      html += '<section><div class="sect-title"><b>'+head+'</b><span>'+byDate[ds].length+' 场</span></div>'+
+        byDate[ds].map(evHTML).join("")+'</section>';
+    });
+  }else{
+    const groups = {};
+    list.forEach(e=>{ const [k,label]=sectionOf(e.time); (groups[k]=groups[k]||{label,items:[]}).items.push(e); });
+    ["morning","afternoon","evening","latenight"].forEach(k=>{
+      if(!groups[k]) return;
+      const g = groups[k];
+      // 同一开赛时间超过 slotLimit 时折叠，避免资格赛几十场刷屏
+      const byTime = {};
+      g.items.forEach(e=>{ (byTime[e.time]=byTime[e.time]||[]).push(e); });
+      let shown = 0, total = g.items.length;
+      let inner = "";
+      Object.keys(byTime).sort().forEach(t=>{
+        const arr = byTime[t];
+        const lim = S.slotLimit>0 ? S.slotLimit : arr.length;
+        inner += arr.slice(0,lim).map(evHTML).join("");
+        shown += Math.min(arr.length, lim);
+      });
+      const hiddenN = total - shown;
+      html += '<section><div class="sect-title"><b>'+g.label+'</b><span>'+total+' 场</span>'+
+        (hiddenN>0?'<button class="linkbtn" data-act="showall" style="background:none">还有 '+hiddenN+' 场被折叠 · 全部展开</button>':"")+
+        (k==="latenight"?'<span style="color:var(--orange)">· 熬夜场，可用「只看白天」隐藏</span>':"")+'</div>'+
+        inner+'</section>';
+    });
+  }
+  html += '<div class="addline"><div class="line"></div><button class="addbtn" data-act="add">＋ 给 '+fmtDate(S.date)+' 加一场</button><div class="line"></div></div>';
+  box.innerHTML = html;
+
+  renderMajors();
+}
+
+function renderMajors(){
+  const now = new Date();
+  const todayStr = fmtDate(now);
+  const items = MAJORS.map(m=>{
+    const status = todayStr>m.end ? "done" : (todayStr>=m.start ? "live" : "soon");
+    const label = status==="done"?"已结束":(status==="live"?"进行中":"即将开始");
+    return '<div class="cal-item '+(status==="done"?"past ":"")+status+'">'+
+      '<div class="ttl">'+esc(m.name)+'</div>'+
+      '<div class="dt">'+m.start.replace(/-/g,".")+' – '+m.end.replace(/-/g,".")+' · '+esc(m.place)+'</div>'+
+      '<span class="stt">'+label+'</span> <span class="dt">'+esc(m.note||"")+'</span></div>';
+  }).join("");
+  $("#calGrid").innerHTML = items;
+}
+
+/* ============================================================
+   7. 交互
+   ============================================================ */
+function toast(msg){
+  const t=$("#toast"); t.textContent=msg; t.classList.add("show");
+  clearTimeout(toast._t); toast._t=setTimeout(()=>t.classList.remove("show"),2200);
+}
+function toggleSet(set,val){ if(set.has(val)) set.delete(val); else set.add(val); }
+function clearFilters(){
+  S.sports.clear(); S.events.clear(); S.stage="all"; S.china=false; S.medal=false; S.focusOnly=false;
+  S.noLate=true; S.winStart=6*60; S.winEnd=23*60;
+  S.q=""; S.allDays=false;
+  const si=$("#searchInput"); if(si) si.value="";
+  const ad=$("#tAllDays"); if(ad) ad.classList.remove("on");
+  $("#tChina").classList.remove("on"); $("#tMedal").classList.remove("on");
+  $("#tNoLate").classList.add("on"); $("#tFocus").classList.remove("on");
+  $$("#stageSeg button").forEach(b=>b.classList.toggle("on",b.dataset.stage==="all"));
+  syncWin();
+  persistViews(); render();
+}
+function syncWin(){
+  $("#winStart").value = String(S.winStart/60);
+  $("#winEnd").value = String(S.winEnd/60);
+  $("#winStartTxt").textContent = fmtMin(S.winStart);
+  $("#winEndTxt").textContent = fmtMin(S.winEnd);
+  const noLateOn = S.noLate;
+  $("#timewinBox").style.opacity = noLateOn? "1":".38";
+}
+
+// 项目/赛事 chip：按下即筛选（保留双击加★关注）
+document.addEventListener("mousedown", e=>{
+  if(e.button!==0) return;
+  const chip = e.target.closest('.chip[data-kind="sport"], .chip[data-kind="event"]');
+  if(!chip) return;
+  e.preventDefault();
+  if(chip.dataset.kind==="sport") toggleSet(S.sports, chip.dataset.val);
+  else toggleSet(S.events, chip.dataset.val);
+  persistViews(); render();
+});
+
+// 每时段显示场数
+$("#slotSeg").addEventListener("click", e=>{
+  const b = e.target.closest("button"); if(!b) return;
+  S.slotLimit = +b.dataset.slot || 0;
+  $$("#slotSeg button").forEach(x=>x.classList.toggle("on",x===b));
+  persistViews(); render();
+});
+
+// 点击委托
+document.addEventListener("click", e=>{
+  const t = e.target.closest("button, [data-act]");
+  if(!t) return;
+  const act = t.dataset.act;
+
+  if(t.dataset.date){ goDate(parseDate(t.dataset.date)); return; }
+
+  if(act==="clearfilters"){ clearFilters(); return; }
+  if(act==="showall"){ S.slotLimit = 0; persistViews(); render(); toast("已展开当前全部场次"); return; }
+  if(act==="clearsearch"){
+    S.q=""; S.allDays=false; $("#searchInput").value=""; $("#tAllDays").classList.remove("on");
+    persistViews(); render(); return;
+  }
+  if(act==="clearfocus"){
+    S.focus.clear(); saveLS(STORE.focus,[]); S.focusOnly=false; $("#tFocus").classList.remove("on");
+    persistViews(); render(); toast("已清空★关注"); return;
+  }
+  if(act==="add"){ openDialog(null); return; }
+  if(act==="edit"){ openDialog(t.dataset.id); return; }
+  if(act==="del"){
+    if(!confirm("删除这条自定义比赛？删除后不可恢复（内置赛程不受影响）。")) return;
+    CUSTOM = CUSTOM.filter(x=>x.id!==t.dataset.id); saveLS(STORE.custom,CUSTOM);
+    toast("已删除"); render(); return;
+  }
+  if(act==="played"){
+    toggleSet(S.played, t.dataset.id); saveLS(STORE.played,[...S.played]); render(); return;
+  }
+  if(t.id==="prevDay"){ goDate(addDays(S.date,-1)); return; }
+  if(t.id==="nextDay"){ goDate(addDays(S.date,1)); return; }
+  if(t.id==="btnToday"){ if(!sameDay(S.date,S.today)) goDate(S.today); return; }
+  if(t.id==="btnTheme"){ applyTheme(S.theme === "light" ? "dark" : "light", true); return; }
+  if(t.id==="btnPrint"){ window.print(); return; }
+
+  if(t.id==="tChina"){ S.china=!S.china; t.classList.toggle("on",S.china); persistViews(); render(); return; }
+  if(t.id==="tMedal"){ S.medal=!S.medal; t.classList.toggle("on",S.medal); persistViews(); render(); return; }
+  if(t.id==="tNoLate"){ S.noLate=!S.noLate; t.classList.toggle("on",S.noLate); syncWin(); persistViews(); render(); return; }
+  if(t.id==="tFocus"){ S.focusOnly=!S.focusOnly; t.classList.toggle("on",S.focusOnly); persistViews(); render(); return; }
+  if(t.id==="tAllDays"){ S.allDays=!S.allDays; t.classList.toggle("on",S.allDays); persistViews(); render(); return; }
+
+  if(act==="export"){} // handled by id below
+  if(t.id==="btnExport"){
+    const payload = {app:"观赛日历", version:1, exportedAt:new Date().toISOString(), custom:CUSTOM};
+    const blob = new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
+    const a=document.createElement("a"); a.href=URL.createObjectURL(blob);
+    a.download="guansai-events-"+fmtDate(new Date())+".json"; a.click();
+    setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+    toast("已导出自定义比赛"); return;
+  }
+  if(t.id==="btnImport"){ $("#fileInput").click(); return; }
+  if(t.id==="btnAdd"){ openDialog(null); return; }
+});
+
+// 双击项目/赛事 = 关注
+document.addEventListener("dblclick", e=>{
+  const chip = e.target.closest('.chip[data-kind="sport"], .chip[data-kind="event"]');
+  if(!chip) return;
+  const key = (chip.dataset.kind==="sport"?"sport:":"event:")+chip.dataset.val;
+  toggleSet(S.focus,key); saveLS(STORE.focus,[...S.focus]);
+  toast((S.focus.has(key)?"★ 已关注 ":"已取消关注 ")+chip.dataset.val);
+  render();
+});
+
+// 搜索（跨天）
+let searchTimer = null;
+$("#searchInput").addEventListener("input", e=>{
+  const v = e.target.value;
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(()=>{
+    S.q = v.trim();
+    if(S.q) S.allDays = true;
+    const t = $("#tAllDays"); if(t) t.classList.toggle("on",S.allDays);
+    persistViews(); render();
+  }, 220);
+});
+$("#searchInput").addEventListener("keydown", e=>{ if(e.key==="Escape"){ e.target.value=""; S.q=""; S.allDays=false; $("#tAllDays").classList.remove("on"); persistViews(); render(); } });
+
+// 赛段分段
+$("#stageSeg").addEventListener("click", e=>{
+  const b=e.target.closest("button"); if(!b) return;
+  S.stage=b.dataset.stage;
+  $$("#stageSeg button").forEach(x=>x.classList.toggle("on",x===b));
+  persistViews(); render();
+});
+// 地址栏 #date= 变化（分享/手动改地址）
+window.addEventListener("hashchange", ()=>{
+  const d = dateFromHash();
+  if(d && fmtDate(d)!==fmtDate(S.date)){ S.date=d; renderDaystrip(); render(); }
+});
+// 作息时间窗
+$("#winStart").addEventListener("input", e=>{  const v=(+e.target.value)*60;
+  S.winStart=Math.min(v, S.winEnd-60);
+  S.noLate=true; $("#tNoLate").classList.add("on");
+  syncWin(); persistViews(); render();
+});
+$("#winEnd").addEventListener("input", e=>{
+  const v=(+e.target.value)*60;
+  S.winEnd=Math.max(v, S.winStart+60);
+  S.noLate=true; $("#tNoLate").classList.add("on");
+  syncWin(); persistViews(); render();
+});
+$("#jumpDate").addEventListener("change", e=>{ if(e.target.value) goDate(parseDate(e.target.value)); });
+
+// 键盘
+document.addEventListener("keydown", e=>{
+  if(e.target.matches("input,textarea,select")) return;
+  if(e.key==="ArrowLeft"){ goDate(addDays(S.date,-1)); }
+  else if(e.key==="ArrowRight"){ goDate(addDays(S.date,1)); }
+  else if(e.key==="t"||e.key==="T"){ goDate(S.today); }
+  else if(e.key==="n"||e.key==="N"){ openDialog(null); }
+  else if(e.key==="f"||e.key==="F"){ S.china=!S.china; $("#tChina").classList.toggle("on",S.china); persistViews(); render(); }
+  else if(e.key==="m"||e.key==="M"){ S.medal=!S.medal; $("#tMedal").classList.toggle("on",S.medal); persistViews(); render(); }
+  else if(e.key==="x"||e.key==="X"){ applyTheme(S.theme === "light" ? "dark" : "light", true); }
+  else if(e.key==="l"||e.key==="L"){ S.noLate=!S.noLate; $("#tNoLate").classList.toggle("on",S.noLate); syncWin(); persistViews(); render(); }
+  else if(e.key==="Escape"){ closeDialog(); }
+});
+
+/* ============================================================
+   8. 添加 / 编辑弹窗
+   ============================================================ */
+let editingId = null;
+function openDialog(id){
+  editingId = id || null;
+  const ev = id ? allEvents().find(x=>x.id===id) : null;
+  $("#dlgTitle").textContent = ev? "编辑比赛":"添加比赛";
+  $("#fDate").value = ev? ev.date : fmtDate(S.date);
+  $("#fTime").value = ev? ev.time : "";
+  $("#fSport").value = ev? ev.sport : "";
+  $("#fTour").value = ev? ev.tour : "";
+  $("#fStage").value = ev? (ev.stage||"") : "";
+  $("#fMedal").value = ev && ev.medal ? "yes":"no";
+  $("#fA").value = ev && ev.pairs && ev.pairs[0] ? ev.pairs[0].name : "";
+  $("#fB").value = ev && ev.pairs && ev.pairs[1] ? ev.pairs[1].name : "";
+  $("#fCodeA").value = ev && ev.pairs && ev.pairs[0] ? (ev.pairs[0].code||"") : "";
+  $("#fCodeB").value = ev && ev.pairs && ev.pairs[1] ? (ev.pairs[1].code||"") : "";
+  $("#fCnA").checked = !!(ev && ev.pairs && ev.pairs[0] && ev.pairs[0].cn);
+  $("#fCnB").checked = !!(ev && ev.pairs && ev.pairs[1] && ev.pairs[1].cn);
+  $("#fCnNote").checked = !!(ev && ev.cnNote);
+  $("#fChan").value = ev && ev.chan ? ev.chan.join(" / ") : "";
+  $("#fNote").value = ev? (ev.note||"") : "";
+  $("#fErr").textContent = "";
+  $("#fDelete").style.display = (ev && ev.custom)? "":"none";
+  $("#mask").classList.add("open");
+  setTimeout(()=>$("#fTime").focus(),50);
+}
+function closeDialog(){ $("#mask").classList.remove("open"); editingId=null; }
+$("#fCancel").addEventListener("click", closeDialog);
+$("#mask").addEventListener("click", e=>{ if(e.target.id==="mask") closeDialog(); });
+$("#fDelete").addEventListener("click", ()=>{
+  if(!editingId || !confirm("删除这条自定义比赛？")) return;
+  CUSTOM = CUSTOM.filter(x=>x.id!==editingId); saveLS(STORE.custom,CUSTOM);
+  closeDialog(); toast("已删除"); render();
+});
+$("#fSave").addEventListener("click", ()=>{
+  const date=$("#fDate").value.trim(), time=$("#fTime").value.trim();
+  const sport=$("#fSport").value.trim(), tour=$("#fTour").value.trim();
+  const a=$("#fA").value.trim(), b=$("#fB").value.trim();
+  if(!date||!time){ $("#fErr").textContent="日期和开始时间必填。"; return; }
+  if(!sport||!tour){ $("#fErr").textContent="体育项目和赛事名称必填。"; return; }
+  const pairs=[];
+  if(a) pairs.push({name:a, code:($("#fCodeA").value.trim()||($("#fCnA").checked?"CN":"")), cn:$("#fCnA").checked});
+  if(b) pairs.push({name:b, code:($("#fCodeB").value.trim()||($("#fCnB").checked?"CN":"")), cn:$("#fCnB").checked});
+  const chan=$("#fChan").value.split(/[\/、,，]/).map(x=>x.trim()).filter(Boolean);
+  const base = {
+    date, time, sport, tour,
+    stage:$("#fStage").value.trim(),
+    medal:$("#fMedal").value==="yes",
+    pairs, chan,
+    cnNote:$("#fCnNote").checked,
+    note:$("#fNote").value.trim(),
+    src:"自建", custom:true
+  };
+  if(editingId){
+    const i=CUSTOM.findIndex(x=>x.id===editingId);
+    if(i>=0){ CUSTOM[i]=Object.assign({},CUSTOM[i],base,{id:editingId}); }
+  }else{
+    CUSTOM.push(Object.assign({id:uid()},base));
+  }
+  saveLS(STORE.custom,CUSTOM);
+  closeDialog(); toast("已保存");
+  goDate(parseDate(date));
+});
+
+/* ============================================================
+   9. 导入
+   ============================================================ */
+$("#fileInput").addEventListener("change", e=>{
+  const f=e.target.files && e.target.files[0]; if(!f) return;
+  const r=new FileReader();
+  r.onload=()=>{
+    try{
+      const data=JSON.parse(r.result);
+      const arr = Array.isArray(data)? data : (data.custom||data.events||[]);
+      if(!Array.isArray(arr)) throw new Error("格式不对");
+      let n=0;
+      arr.forEach(x=>{
+        if(!x || !x.date || !x.time || !x.tour) return;
+        const item = Object.assign({},x,{custom:true, src:x.src||"导入"});
+        if(!item.id || CUSTOM.some(c=>c.id===item.id)) item.id=uid();
+        CUSTOM.push(item); n++;
+      });
+      saveLS(STORE.custom,CUSTOM);
+      toast("导入 "+n+" 条");
+      render();
+    }catch(err){
+      toast("导入失败：需要 JSON 数组（或含 custom 数组的对象）");
+    }
+  };
+  r.readAsText(f,"utf-8");
+  e.target.value="";
+});
+
+/* ============================================================
+   10. 初始化
+   ============================================================ */
+(function init(){
+  initTheme();
+  $("#dataStamp").textContent = AUTO
+    ? ("自动数据：" + (AUTO.generatedAt||"未知") + " · " + (AUTO_EVENTS.length) + " 场")
+    : ("内置数据：" + DATA_STAMP);
+  $("#sportList").innerHTML = SPORTS.map(s=>'<option value="'+esc(s[0])+'">').join("");
+  $("#tChina").classList.toggle("on",S.china);
+  $("#tMedal").classList.toggle("on",S.medal);
+  $("#tNoLate").classList.toggle("on",S.noLate);
+  $("#tFocus").classList.toggle("on",S.focusOnly);
+  $("#tAllDays").classList.toggle("on",S.allDays);
+  $$("#slotSeg button").forEach(b=>b.classList.toggle("on",(+b.dataset.slot||0)===S.slotLimit));
+  if(S.q) $("#searchInput").value = S.q;
+  $$("#stageSeg button").forEach(b=>b.classList.toggle("on",b.dataset.stage===S.stage));
+  syncWin();
+  const hd = dateFromHash();
+  if(hd) S.date = hd;
+  renderDaystrip();
+  render();
+})();
+
+})();
+</script>
+</body>
+</html>

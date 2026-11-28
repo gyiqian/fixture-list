@@ -1,0 +1,14 @@
+# 运行时缓存与本地环境（不进仓库）
+data/raw/
+data/refresh.log
+__pycache__/
+*.pyc
+.edge-cdp/
+.dsh-created-plugins/
+dev/*.png
+dev/*.html
+.check.js
+
+# 本地 DSH 侧栏插件构建产物体积较大，仍保留（如需精简可移除）
+# viewer/client.js
+dev/out*.txt

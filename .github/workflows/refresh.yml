@@ -1,0 +1,55 @@
+name: refresh-schedule
+
+# 每天 01:00 UTC（北京时间 09:00）自动刷新赛程，并提交新的 schedule.js。
+# 也可以在 Actions 页面点 “Run workflow” 手动触发。
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: refresh-schedule
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Refresh schedule data
+        id: refresh
+        continue-on-error: true
+        run: python scripts/refresh_all.py --skip-viewer
+
+      - name: Commit and push when data changed
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add schedule.js data/schedule.json
+          if git diff --cached --quiet; then
+            echo "没有数据变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "data: 自动更新 $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')"
+          git push
+
+      - name: Warn when nothing new was fetched
+        if: steps.refresh.outcome != 'success'
+        run: |
+          echo "::warning::本次抓取没有产生新数据（或部分来源失败），已保留上一版数据。"
