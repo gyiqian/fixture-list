@@ -921,7 +921,7 @@ function allEvents(){
   const autoKeys = {};
   AUTO_EVENTS.forEach(e=>{ autoKeys[e.date+"|"+(e.time||"")] = 1; });
   // 有自动数据时：去掉同时间的兜底条目，也去掉纯占位的「示例」条目
-  const seedLeft = SEED.filter(e=>!autoKeys[e.date+"|"+(e.time||"")] && e.src !== "示例");
+  const seedLeft = [];   // 只显示抓取数据，不再混入手写条目
   return AUTO_EVENTS.concat(seedLeft, CUSTOM);
 }
 
