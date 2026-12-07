@@ -1,11 +1,11 @@
-/* 由 scripts/parse_sources.py 自动生成，请勿手改。生成时间: 2026-12-06 16:37 */
+/* 由 scripts/parse_sources.py 自动生成，请勿手改。生成时间: 2026-12-07 17:33 */
 window.SCHEDULE_DATA = {
  "app": "观赛日历",
- "generatedAt": "2026-12-06 16:37",
+ "generatedAt": "2026-12-07 17:33",
  "timezone": "Asia/Shanghai",
  "sources": {
   "wpbsacn": 96,
-  "zhibo8": 60
+  "zhibo8": 47
  },
  "sourceStatus": {
   "wpbsacn": {
@@ -13,7 +13,7 @@ window.SCHEDULE_DATA = {
    "fresh": true
   },
   "zhibo8": {
-   "count": 60,
+   "count": 47,
    "fresh": true
   },
   "sofascore": {
@@ -23,1151 +23,7 @@ window.SCHEDULE_DATA = {
  },
  "events": [
   {
-   "id": "zb8-2026-12-06-1700-89865",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "sport": "篮球",
-   "tour": "中国男篮赛事",
-   "stage": "AUBL小组赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "上海交通大学",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "延世大学",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "CCTV5"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-1900-99626",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "sport": "足球",
-   "tour": "中国足协杯",
-   "stage": "足协杯决赛",
-   "medal": true,
-   "pairs": [
-    {
-     "name": "上海海港",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "云南玉昆",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "CCTV5"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-1930-68046",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "sport": "足球",
-   "tour": "意甲联赛",
-   "stage": "意甲第14轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "热那亚",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "都灵",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-1935-13940",
-   "date": "2026-12-06",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "江苏",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "宁波",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-1935-32993",
-   "date": "2026-12-06",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "辽宁",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "广东",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-1935-7493",
-   "date": "2026-12-06",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "广厦",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "同曦",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-1935-8253",
-   "date": "2026-12-06",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "山东",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "吉林",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-2100-86199",
-   "date": "2026-12-06",
-   "time": "21:00",
-   "sport": "足球",
-   "tour": "西甲联赛",
-   "stage": "西甲第15轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "奥萨苏纳",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "埃尔切",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-2130-84254",
-   "date": "2026-12-06",
-   "time": "21:30",
-   "sport": "足球",
-   "tour": "荷甲 足球",
-   "stage": "荷甲第15轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "阿贾克斯",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "乌德勒支",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-2200-4890",
-   "date": "2026-12-06",
-   "time": "22:00",
-   "sport": "足球",
-   "tour": "英超联赛",
-   "stage": "英超第14轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "埃弗顿",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "富勒姆",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-2200-79075",
-   "date": "2026-12-06",
-   "time": "22:00",
-   "sport": "足球",
-   "tour": "英超联赛",
-   "stage": "英超第14轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "纽卡斯尔联",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "桑德兰",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-2200-94058",
-   "date": "2026-12-06",
-   "time": "22:00",
-   "sport": "足球",
-   "tour": "法甲联赛",
-   "stage": "法甲第13轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "特鲁瓦",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "里昂",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-2200-97410",
-   "date": "2026-12-06",
-   "time": "22:00",
-   "sport": "足球",
-   "tour": "意甲联赛",
-   "stage": "意甲第14轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "拉齐奥",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "亚特兰大",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-2230-40332",
-   "date": "2026-12-06",
-   "time": "22:30",
-   "sport": "足球",
-   "tour": "德甲联赛",
-   "stage": "德甲第12轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "沙尔克04",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "多特蒙德",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-06-2315-99465",
-   "date": "2026-12-06",
-   "time": "23:15",
-   "sport": "足球",
-   "tour": "西甲联赛",
-   "stage": "西甲第15轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "毕尔巴鄂竞技",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "皇家马德里",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0000-64680",
-   "date": "2026-12-07",
-   "time": "00:00",
-   "sport": "足球",
-   "tour": "特拉布宗 足球",
-   "stage": "土超第14轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "特拉布宗",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "科鲁姆",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0015-19562",
-   "date": "2026-12-07",
-   "time": "00:15",
-   "sport": "足球",
-   "tour": "法甲联赛",
-   "stage": "法甲第13轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "雷恩",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "布雷斯特",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0030-27552",
-   "date": "2026-12-07",
-   "time": "00:30",
-   "sport": "足球",
-   "tour": "英超联赛",
-   "stage": "英超第14轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "热刺",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "阿森纳",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0030-68954",
-   "date": "2026-12-07",
-   "time": "00:30",
-   "sport": "足球",
-   "tour": "德甲联赛",
-   "stage": "德甲第12轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "埃尔沃斯贝格",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "斯图加特",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0100-54121",
-   "date": "2026-12-07",
-   "time": "01:00",
-   "sport": "足球",
-   "tour": "意甲联赛",
-   "stage": "意甲第14轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "尤文图斯",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "乌迪内斯",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0100-96677",
-   "date": "2026-12-07",
-   "time": "01:00",
-   "sport": "足球",
-   "tour": "抽签tab 足球",
-   "stage": "",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "2028欧洲杯",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "抽签",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0130-20292",
-   "date": "2026-12-07",
-   "time": "01:30",
-   "sport": "足球",
-   "tour": "西甲联赛",
-   "stage": "西甲第15轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "赫塔费",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "瓦伦西亚",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0200-24996",
-   "date": "2026-12-07",
-   "time": "02:00",
-   "sport": "篮球",
-   "tour": "NCAA",
-   "stage": "NCAA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "维克森林",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "马萨诸塞大学",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0300-65858",
-   "date": "2026-12-07",
-   "time": "03:00",
-   "sport": "足球",
-   "tour": "格雷米奥 足球",
-   "stage": "巴西杯决赛",
-   "medal": true,
-   "pairs": [
-    {
-     "name": "格雷米奥",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "帕尔梅拉斯",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0345-54284",
-   "date": "2026-12-07",
-   "time": "03:45",
-   "sport": "足球",
-   "tour": "意甲联赛",
-   "stage": "意甲第14轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "AC米兰",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "帕尔马",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0345-98316",
-   "date": "2026-12-07",
-   "time": "03:45",
-   "sport": "足球",
-   "tour": "法甲联赛",
-   "stage": "法甲第13轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "马赛",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "尼斯",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0400-15793",
-   "date": "2026-12-07",
-   "time": "04:00",
-   "sport": "足球",
-   "tour": "西甲联赛",
-   "stage": "西甲第15轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "马德里竞技",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "皇家贝蒂斯",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0430-74771",
-   "date": "2026-12-07",
-   "time": "04:30",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "NBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "太阳",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "火箭",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0600-69700",
-   "date": "2026-12-07",
-   "time": "06:00",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "NBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "雄鹿",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "爵士",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0700-11412",
-   "date": "2026-12-07",
-   "time": "07:00",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "NBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "魔术",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "骑士",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0700-57044",
-   "date": "2026-12-07",
-   "time": "07:00",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "NBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "奇才",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "尼克斯",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0800-18607",
-   "date": "2026-12-07",
-   "time": "08:00",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "NBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "湖人",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "雷霆",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-0800-58486",
-   "date": "2026-12-07",
-   "time": "08:00",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "NBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "快船",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "森林狼",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-1000-11273",
-   "date": "2026-12-07",
-   "time": "10:00",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "NBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "国王",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "掘金",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-1935-1467",
-   "date": "2026-12-07",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "天津",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "上海",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-1935-42861",
-   "date": "2026-12-07",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "深圳",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "浙江",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-1935-50488",
-   "date": "2026-12-07",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "福建",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "广州",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-07-1935-89112",
+   "id": "zb8-2026-12-07-1935-41748",
    "date": "2026-12-07",
    "time": "19:35",
    "sport": "篮球",
@@ -1194,11 +50,42 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-07-1935-95888",
+   "id": "zb8-2026-12-07-1935-52900",
+   "date": "2026-12-07",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "天津",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "上海",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-07-1935-61266",
    "date": "2026-12-07",
    "time": "19:35",
    "sport": "篮球",
@@ -1225,11 +112,73 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-07-2000-43382",
+   "id": "zb8-2026-12-07-1935-90410",
+   "date": "2026-12-07",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "深圳",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "浙江",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-07-1935-91209",
+   "date": "2026-12-07",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "福建",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "广州",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-07-2000-53647",
    "date": "2026-12-07",
    "time": "20:00",
    "sport": "篮球",
@@ -1256,11 +205,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-07-2000-70469",
+   "id": "zb8-2026-12-07-2000-69840",
    "date": "2026-12-07",
    "time": "20:00",
    "sport": "篮球",
@@ -1287,11 +236,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-07-2100-56765",
+   "id": "zb8-2026-12-07-2100-25018",
    "date": "2026-12-07",
    "time": "21:00",
    "sport": "足球",
@@ -1318,11 +267,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-07-2145-95010",
+   "id": "zb8-2026-12-07-2145-8153",
    "date": "2026-12-07",
    "time": "21:45",
    "sport": "足球",
@@ -1349,11 +298,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-07-2200-55880",
+   "id": "zb8-2026-12-07-2200-65354",
    "date": "2026-12-07",
    "time": "22:00",
    "sport": "足球",
@@ -1380,11 +329,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-07-2300-75608",
+   "id": "zb8-2026-12-07-2300-73513",
    "date": "2026-12-07",
    "time": "23:00",
    "sport": "足球",
@@ -1411,11 +360,40 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0000-3346",
+   "id": "zb8-2026-12-08-0000-26963",
+   "date": "2026-12-08",
+   "time": "00:00",
+   "sport": "篮球",
+   "tour": "NCAA",
+   "stage": "NCAA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "南弗吉尼亚大学",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "西卡罗来纳",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-08-0000-47679",
    "date": "2026-12-08",
    "time": "00:00",
    "sport": "足球",
@@ -1442,71 +420,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0000-38907",
-   "date": "2026-12-08",
-   "time": "00:00",
-   "sport": "足球",
-   "tour": "亚冠精英联赛",
-   "stage": "亚冠精英联赛西亚区第6轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "胡拜尔库迪西亚",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "北方体育",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-08-0000-6991",
-   "date": "2026-12-08",
-   "time": "00:00",
-   "sport": "篮球",
-   "tour": "NCAA",
-   "stage": "NCAA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "南弗吉尼亚大学",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "西卡罗来纳",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-08-0000-91996",
+   "id": "zb8-2026-12-08-0000-59165",
    "date": "2026-12-08",
    "time": "00:00",
    "sport": "足球",
@@ -1533,11 +451,42 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0130-27193",
+   "id": "zb8-2026-12-08-0000-62208",
+   "date": "2026-12-08",
+   "time": "00:00",
+   "sport": "足球",
+   "tour": "亚冠精英联赛",
+   "stage": "亚冠精英联赛西亚区第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "胡拜尔库迪西亚",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "北方体育",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-08-0130-89150",
    "date": "2026-12-08",
    "time": "01:30",
    "sport": "足球",
@@ -1564,11 +513,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0215-22390",
+   "id": "zb8-2026-12-08-0215-21900",
    "date": "2026-12-08",
    "time": "02:15",
    "sport": "足球",
@@ -1595,11 +544,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0215-3505",
+   "id": "zb8-2026-12-08-0215-22902",
    "date": "2026-12-08",
    "time": "02:15",
    "sport": "足球",
@@ -1626,11 +575,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0215-68698",
+   "id": "zb8-2026-12-08-0215-30390",
    "date": "2026-12-08",
    "time": "02:15",
    "sport": "足球",
@@ -1657,11 +606,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0345-72202",
+   "id": "zb8-2026-12-08-0345-37694",
    "date": "2026-12-08",
    "time": "03:45",
    "sport": "足球",
@@ -1688,11 +637,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0400-41858",
+   "id": "zb8-2026-12-08-0400-81450",
    "date": "2026-12-08",
    "time": "04:00",
    "sport": "足球",
@@ -1719,11 +668,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0800-30993",
+   "id": "zb8-2026-12-08-0800-27911",
    "date": "2026-12-08",
    "time": "08:00",
    "sport": "篮球",
@@ -1751,11 +700,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0830-63270",
+   "id": "zb8-2026-12-08-0830-60852",
    "date": "2026-12-08",
    "time": "08:30",
    "sport": "篮球",
@@ -1783,11 +732,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0900-43859",
+   "id": "zb8-2026-12-08-0900-2599",
    "date": "2026-12-08",
    "time": "09:00",
    "sport": "篮球",
@@ -1815,11 +764,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-0900-66316",
+   "id": "zb8-2026-12-08-0900-28301",
    "date": "2026-12-08",
    "time": "09:00",
    "sport": "篮球",
@@ -1847,11 +796,42 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-08-1935-12336",
+   "id": "zb8-2026-12-08-1900-90238",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "sport": "足球",
+   "tour": "亚洲杯",
+   "stage": "",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "U20亚洲杯",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "抽签",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "CCTV5"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-08-1935-78473",
    "date": "2026-12-08",
    "time": "19:35",
    "sport": "篮球",
@@ -1878,11 +858,642 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:32",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2200-88684",
+   "id": "zb8-2026-12-09-0000-25016",
+   "date": "2026-12-09",
+   "time": "00:00",
+   "sport": "足球",
+   "tour": "亚冠精英联赛",
+   "stage": "亚冠精英联赛西亚区第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "加拉法",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "利雅得胜利",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-0145-82513",
+   "date": "2026-12-09",
+   "time": "01:45",
+   "sport": "足球",
+   "tour": "欧洲冠军联赛",
+   "stage": "欧冠联赛阶段第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "维京",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "费耶诺德",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "爱奇艺体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-0145-84966",
+   "date": "2026-12-09",
+   "time": "01:45",
+   "sport": "足球",
+   "tour": "欧洲冠军联赛",
+   "stage": "欧冠联赛阶段第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "比利亚雷亚尔",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "沙巴巴库",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "爱奇艺体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-0215-29525",
+   "date": "2026-12-09",
+   "time": "02:15",
+   "sport": "足球",
+   "tour": "亚冠精英联赛",
+   "stage": "亚冠精英联赛西亚区第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "吉达国民",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "迪拜国民",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-0400-10971",
+   "date": "2026-12-09",
+   "time": "04:00",
+   "sport": "足球",
+   "tour": "欧洲冠军联赛",
+   "stage": "欧冠联赛阶段第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "那不勒斯",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "布鲁日",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "爱奇艺体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-0400-1664",
+   "date": "2026-12-09",
+   "time": "04:00",
+   "sport": "足球",
+   "tour": "欧洲冠军联赛",
+   "stage": "欧冠联赛阶段第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "罗马",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "葡萄牙体育",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "爱奇艺体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-0400-28156",
+   "date": "2026-12-09",
+   "time": "04:00",
+   "sport": "足球",
+   "tour": "欧洲冠军联赛",
+   "stage": "欧冠联赛阶段第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "拜仁慕尼黑",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "布拉格斯拉维亚",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "爱奇艺体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-0400-6312",
+   "date": "2026-12-09",
+   "time": "04:00",
+   "sport": "足球",
+   "tour": "欧洲冠军联赛",
+   "stage": "欧冠联赛阶段第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "曼联",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "RB莱比锡",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "爱奇艺体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-0400-63494",
+   "date": "2026-12-09",
+   "time": "04:00",
+   "sport": "足球",
+   "tour": "欧洲冠军联赛",
+   "stage": "欧冠联赛阶段第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "阿斯顿维拉",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "巴黎圣日耳曼",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "爱奇艺体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-0400-76000",
+   "date": "2026-12-09",
+   "time": "04:00",
+   "sport": "足球",
+   "tour": "欧洲冠军联赛",
+   "stage": "欧冠联赛阶段第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "雅典AEK",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "加拉塔萨雷",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "爱奇艺体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-0400-998",
+   "date": "2026-12-09",
+   "time": "04:00",
+   "sport": "足球",
+   "tour": "欧洲冠军联赛",
+   "stage": "欧冠联赛阶段第6轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "巴塞罗那",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "曼城",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "爱奇艺体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-0800-98378",
+   "date": "2026-12-09",
+   "time": "08:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA杯半决赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "凯尔特人",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "老鹰",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-1030-25935",
+   "date": "2026-12-09",
+   "time": "10:30",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA杯半决赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "马刺",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "灰熊",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-1935-37529",
+   "date": "2026-12-09",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "深圳",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "江苏",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-1935-55884",
+   "date": "2026-12-09",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "浙江",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "宁波",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-1935-70599",
+   "date": "2026-12-09",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "青岛",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "同曦",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-1935-70763",
+   "date": "2026-12-09",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "四川",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "广东",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-1935-80663",
+   "date": "2026-12-09",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "北控",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "福建",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-1935-83059",
+   "date": "2026-12-09",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "上海",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "山西",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-09-1935-93681",
+   "date": "2026-12-09",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "广州",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "新疆",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-07 09:32",
+   "durationMin": 120
+  },
+  {
+   "id": "wst-2026单局限时赛-2026-12-09-2200-45378",
    "date": "2026-12-09",
    "time": "22:00",
    "sport": "斯诺克",
@@ -1909,11 +1520,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2210-44780",
+   "id": "wst-2026单局限时赛-2026-12-09-2210-82430",
    "date": "2026-12-09",
    "time": "22:10",
    "sport": "斯诺克",
@@ -1940,11 +1551,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2220-90714",
+   "id": "wst-2026单局限时赛-2026-12-09-2220-90456",
    "date": "2026-12-09",
    "time": "22:20",
    "sport": "斯诺克",
@@ -1971,11 +1582,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2230-63141",
+   "id": "wst-2026单局限时赛-2026-12-09-2230-13162",
    "date": "2026-12-09",
    "time": "22:30",
    "sport": "斯诺克",
@@ -2002,11 +1613,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2240-31845",
+   "id": "wst-2026单局限时赛-2026-12-09-2240-92156",
    "date": "2026-12-09",
    "time": "22:40",
    "sport": "斯诺克",
@@ -2033,11 +1644,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2250-81177",
+   "id": "wst-2026单局限时赛-2026-12-09-2250-53487",
    "date": "2026-12-09",
    "time": "22:50",
    "sport": "斯诺克",
@@ -2064,11 +1675,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2300-53862",
+   "id": "wst-2026单局限时赛-2026-12-09-2300-67315",
    "date": "2026-12-09",
    "time": "23:00",
    "sport": "斯诺克",
@@ -2095,11 +1706,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2310-82958",
+   "id": "wst-2026单局限时赛-2026-12-09-2310-7994",
    "date": "2026-12-09",
    "time": "23:10",
    "sport": "斯诺克",
@@ -2126,11 +1737,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2320-42685",
+   "id": "wst-2026单局限时赛-2026-12-09-2320-52353",
    "date": "2026-12-09",
    "time": "23:20",
    "sport": "斯诺克",
@@ -2157,11 +1768,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2330-39727",
+   "id": "wst-2026单局限时赛-2026-12-09-2330-46972",
    "date": "2026-12-09",
    "time": "23:30",
    "sport": "斯诺克",
@@ -2188,11 +1799,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2340-54270",
+   "id": "wst-2026单局限时赛-2026-12-09-2340-29310",
    "date": "2026-12-09",
    "time": "23:40",
    "sport": "斯诺克",
@@ -2219,11 +1830,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-09-2350-92650",
+   "id": "wst-2026单局限时赛-2026-12-09-2350-59140",
    "date": "2026-12-09",
    "time": "23:50",
    "sport": "斯诺克",
@@ -2250,11 +1861,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0000-81642",
+   "id": "wst-2026单局限时赛-2026-12-10-0000-33306",
    "date": "2026-12-10",
    "time": "00:00",
    "sport": "斯诺克",
@@ -2281,11 +1892,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0010-87886",
+   "id": "wst-2026单局限时赛-2026-12-10-0010-2999",
    "date": "2026-12-10",
    "time": "00:10",
    "sport": "斯诺克",
@@ -2312,11 +1923,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0020-44999",
+   "id": "wst-2026单局限时赛-2026-12-10-0020-48282",
    "date": "2026-12-10",
    "time": "00:20",
    "sport": "斯诺克",
@@ -2343,11 +1954,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0030-47697",
+   "id": "wst-2026单局限时赛-2026-12-10-0030-34513",
    "date": "2026-12-10",
    "time": "00:30",
    "sport": "斯诺克",
@@ -2374,11 +1985,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0400-41574",
+   "id": "wst-2026单局限时赛-2026-12-10-0400-23898",
    "date": "2026-12-10",
    "time": "04:00",
    "sport": "斯诺克",
@@ -2405,11 +2016,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0410-41026",
+   "id": "wst-2026单局限时赛-2026-12-10-0410-33874",
    "date": "2026-12-10",
    "time": "04:10",
    "sport": "斯诺克",
@@ -2436,11 +2047,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0420-59253",
+   "id": "wst-2026单局限时赛-2026-12-10-0420-42858",
    "date": "2026-12-10",
    "time": "04:20",
    "sport": "斯诺克",
@@ -2467,11 +2078,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0430-6513",
+   "id": "wst-2026单局限时赛-2026-12-10-0430-60488",
    "date": "2026-12-10",
    "time": "04:30",
    "sport": "斯诺克",
@@ -2498,11 +2109,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0440-16407",
+   "id": "wst-2026单局限时赛-2026-12-10-0440-35311",
    "date": "2026-12-10",
    "time": "04:40",
    "sport": "斯诺克",
@@ -2529,11 +2140,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0450-60214",
+   "id": "wst-2026单局限时赛-2026-12-10-0450-53377",
    "date": "2026-12-10",
    "time": "04:50",
    "sport": "斯诺克",
@@ -2560,11 +2171,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0500-68988",
+   "id": "wst-2026单局限时赛-2026-12-10-0500-10094",
    "date": "2026-12-10",
    "time": "05:00",
    "sport": "斯诺克",
@@ -2591,11 +2202,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0510-45655",
+   "id": "wst-2026单局限时赛-2026-12-10-0510-54427",
    "date": "2026-12-10",
    "time": "05:10",
    "sport": "斯诺克",
@@ -2622,11 +2233,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0520-76289",
+   "id": "wst-2026单局限时赛-2026-12-10-0520-50467",
    "date": "2026-12-10",
    "time": "05:20",
    "sport": "斯诺克",
@@ -2653,11 +2264,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0530-60127",
+   "id": "wst-2026单局限时赛-2026-12-10-0530-87987",
    "date": "2026-12-10",
    "time": "05:30",
    "sport": "斯诺克",
@@ -2684,11 +2295,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0540-10563",
+   "id": "wst-2026单局限时赛-2026-12-10-0540-62841",
    "date": "2026-12-10",
    "time": "05:40",
    "sport": "斯诺克",
@@ -2715,11 +2326,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0550-49113",
+   "id": "wst-2026单局限时赛-2026-12-10-0550-34953",
    "date": "2026-12-10",
    "time": "05:50",
    "sport": "斯诺克",
@@ -2746,11 +2357,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0600-54780",
+   "id": "wst-2026单局限时赛-2026-12-10-0600-51864",
    "date": "2026-12-10",
    "time": "06:00",
    "sport": "斯诺克",
@@ -2777,11 +2388,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0610-39837",
+   "id": "wst-2026单局限时赛-2026-12-10-0610-99897",
    "date": "2026-12-10",
    "time": "06:10",
    "sport": "斯诺克",
@@ -2808,11 +2419,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0620-29959",
+   "id": "wst-2026单局限时赛-2026-12-10-0620-38906",
    "date": "2026-12-10",
    "time": "06:20",
    "sport": "斯诺克",
@@ -2839,11 +2450,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-0630-42284",
+   "id": "wst-2026单局限时赛-2026-12-10-0630-73729",
    "date": "2026-12-10",
    "time": "06:30",
    "sport": "斯诺克",
@@ -2870,11 +2481,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2200-6338",
+   "id": "wst-2026单局限时赛-2026-12-10-2200-92722",
    "date": "2026-12-10",
    "time": "22:00",
    "sport": "斯诺克",
@@ -2901,11 +2512,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2210-7808",
+   "id": "wst-2026单局限时赛-2026-12-10-2210-60923",
    "date": "2026-12-10",
    "time": "22:10",
    "sport": "斯诺克",
@@ -2932,11 +2543,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2220-26939",
+   "id": "wst-2026单局限时赛-2026-12-10-2220-52070",
    "date": "2026-12-10",
    "time": "22:20",
    "sport": "斯诺克",
@@ -2963,11 +2574,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2230-91885",
+   "id": "wst-2026单局限时赛-2026-12-10-2230-38681",
    "date": "2026-12-10",
    "time": "22:30",
    "sport": "斯诺克",
@@ -2994,11 +2605,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2240-64544",
+   "id": "wst-2026单局限时赛-2026-12-10-2240-22161",
    "date": "2026-12-10",
    "time": "22:40",
    "sport": "斯诺克",
@@ -3025,11 +2636,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2250-59408",
+   "id": "wst-2026单局限时赛-2026-12-10-2250-62798",
    "date": "2026-12-10",
    "time": "22:50",
    "sport": "斯诺克",
@@ -3056,11 +2667,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2300-95684",
+   "id": "wst-2026单局限时赛-2026-12-10-2300-10902",
    "date": "2026-12-10",
    "time": "23:00",
    "sport": "斯诺克",
@@ -3087,11 +2698,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2310-22981",
+   "id": "wst-2026单局限时赛-2026-12-10-2310-46520",
    "date": "2026-12-10",
    "time": "23:10",
    "sport": "斯诺克",
@@ -3118,11 +2729,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2320-48322",
+   "id": "wst-2026单局限时赛-2026-12-10-2320-2318",
    "date": "2026-12-10",
    "time": "23:20",
    "sport": "斯诺克",
@@ -3149,11 +2760,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2330-23344",
+   "id": "wst-2026单局限时赛-2026-12-10-2330-52007",
    "date": "2026-12-10",
    "time": "23:30",
    "sport": "斯诺克",
@@ -3180,11 +2791,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2340-16827",
+   "id": "wst-2026单局限时赛-2026-12-10-2340-2723",
    "date": "2026-12-10",
    "time": "23:40",
    "sport": "斯诺克",
@@ -3211,11 +2822,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-10-2350-80887",
+   "id": "wst-2026单局限时赛-2026-12-10-2350-24910",
    "date": "2026-12-10",
    "time": "23:50",
    "sport": "斯诺克",
@@ -3242,11 +2853,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0000-4097",
+   "id": "wst-2026单局限时赛-2026-12-11-0000-72085",
    "date": "2026-12-11",
    "time": "00:00",
    "sport": "斯诺克",
@@ -3273,11 +2884,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0010-59536",
+   "id": "wst-2026单局限时赛-2026-12-11-0010-44407",
    "date": "2026-12-11",
    "time": "00:10",
    "sport": "斯诺克",
@@ -3304,11 +2915,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0020-32437",
+   "id": "wst-2026单局限时赛-2026-12-11-0020-33861",
    "date": "2026-12-11",
    "time": "00:20",
    "sport": "斯诺克",
@@ -3335,11 +2946,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0030-84356",
+   "id": "wst-2026单局限时赛-2026-12-11-0030-21624",
    "date": "2026-12-11",
    "time": "00:30",
    "sport": "斯诺克",
@@ -3366,11 +2977,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0400-45599",
+   "id": "wst-2026单局限时赛-2026-12-11-0400-16387",
    "date": "2026-12-11",
    "time": "04:00",
    "sport": "斯诺克",
@@ -3397,11 +3008,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0410-62683",
+   "id": "wst-2026单局限时赛-2026-12-11-0410-59644",
    "date": "2026-12-11",
    "time": "04:10",
    "sport": "斯诺克",
@@ -3428,11 +3039,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0420-58070",
+   "id": "wst-2026单局限时赛-2026-12-11-0420-1698",
    "date": "2026-12-11",
    "time": "04:20",
    "sport": "斯诺克",
@@ -3459,11 +3070,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0430-77698",
+   "id": "wst-2026单局限时赛-2026-12-11-0430-88905",
    "date": "2026-12-11",
    "time": "04:30",
    "sport": "斯诺克",
@@ -3490,11 +3101,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0440-86522",
+   "id": "wst-2026单局限时赛-2026-12-11-0440-53420",
    "date": "2026-12-11",
    "time": "04:40",
    "sport": "斯诺克",
@@ -3521,11 +3132,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0450-4954",
+   "id": "wst-2026单局限时赛-2026-12-11-0450-4090",
    "date": "2026-12-11",
    "time": "04:50",
    "sport": "斯诺克",
@@ -3552,11 +3163,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0500-51512",
+   "id": "wst-2026单局限时赛-2026-12-11-0500-74184",
    "date": "2026-12-11",
    "time": "05:00",
    "sport": "斯诺克",
@@ -3583,11 +3194,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0510-26356",
+   "id": "wst-2026单局限时赛-2026-12-11-0510-31643",
    "date": "2026-12-11",
    "time": "05:10",
    "sport": "斯诺克",
@@ -3614,11 +3225,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0520-32214",
+   "id": "wst-2026单局限时赛-2026-12-11-0520-83031",
    "date": "2026-12-11",
    "time": "05:20",
    "sport": "斯诺克",
@@ -3645,11 +3256,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0530-31081",
+   "id": "wst-2026单局限时赛-2026-12-11-0530-49290",
    "date": "2026-12-11",
    "time": "05:30",
    "sport": "斯诺克",
@@ -3676,11 +3287,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0540-63280",
+   "id": "wst-2026单局限时赛-2026-12-11-0540-63820",
    "date": "2026-12-11",
    "time": "05:40",
    "sport": "斯诺克",
@@ -3707,11 +3318,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0550-91224",
+   "id": "wst-2026单局限时赛-2026-12-11-0550-39803",
    "date": "2026-12-11",
    "time": "05:50",
    "sport": "斯诺克",
@@ -3738,11 +3349,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0600-83652",
+   "id": "wst-2026单局限时赛-2026-12-11-0600-74048",
    "date": "2026-12-11",
    "time": "06:00",
    "sport": "斯诺克",
@@ -3769,11 +3380,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0610-21358",
+   "id": "wst-2026单局限时赛-2026-12-11-0610-48631",
    "date": "2026-12-11",
    "time": "06:10",
    "sport": "斯诺克",
@@ -3800,11 +3411,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0620-1019",
+   "id": "wst-2026单局限时赛-2026-12-11-0620-82272",
    "date": "2026-12-11",
    "time": "06:20",
    "sport": "斯诺克",
@@ -3813,9 +3424,9 @@ window.SCHEDULE_DATA = {
    "medal": false,
    "pairs": [
     {
-     "name": "王信伯",
-     "code": "CN",
-     "cn": true
+     "name": "肖恩·马多克斯",
+     "code": "",
+     "cn": false
     },
     {
      "name": "雷佩凡",
@@ -3827,15 +3438,15 @@ window.SCHEDULE_DATA = {
     "咪咕"
    ],
    "note": null,
-   "cnNote": "中国德比",
+   "cnNote": "",
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026单局限时赛-2026-12-11-0630-67670",
+   "id": "wst-2026单局限时赛-2026-12-11-0630-8670",
    "date": "2026-12-11",
    "time": "06:30",
    "sport": "斯诺克",
@@ -3862,42 +3473,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=64c10dcb-0337-445a-a0b2-c3f2e42cd0b9",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-14-1900-41631",
-   "date": "2026-12-14",
-   "time": "19:00",
-   "sport": "斯诺克",
-   "tour": "斯诺克苏格兰公开赛",
-   "stage": "正赛 首轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "斯佳辉",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "安东尼·麦吉尔",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "WPBSA",
-   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
-   "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "wst-2026苏格兰公开赛-2026-12-14-1900-64303",
+   "id": "wst-2026苏格兰公开赛-2026-12-14-1900-46937",
    "date": "2026-12-14",
    "time": "19:00",
    "sport": "斯诺克",
@@ -3924,25 +3504,25 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-14-2200-25313",
+   "id": "wst-2026苏格兰公开赛-2026-12-14-1900-91132",
    "date": "2026-12-14",
-   "time": "22:00",
+   "time": "19:00",
    "sport": "斯诺克",
    "tour": "斯诺克苏格兰公开赛",
    "stage": "正赛 首轮",
    "medal": false,
    "pairs": [
     {
-     "name": "周跃龙",
-     "code": "CN",
-     "cn": true
+     "name": "斯佳辉",
+     "code": "",
+     "cn": false
     },
     {
-     "name": "迪伦·埃默里",
+     "name": "安东尼·麦吉尔",
      "code": "",
      "cn": false
     }
@@ -3955,42 +3535,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-14-2200-2588",
-   "date": "2026-12-14",
-   "time": "22:00",
-   "sport": "斯诺克",
-   "tour": "斯诺克苏格兰公开赛",
-   "stage": "正赛 首轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "马克·塞尔比",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "马特乌斯·巴拉诺夫斯基",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "WPBSA",
-   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
-   "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "wst-2026苏格兰公开赛-2026-12-14-2200-4585",
+   "id": "wst-2026苏格兰公开赛-2026-12-14-2200-13811",
    "date": "2026-12-14",
    "time": "22:00",
    "sport": "斯诺克",
@@ -4017,11 +3566,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-14-2200-63921",
+   "id": "wst-2026苏格兰公开赛-2026-12-14-2200-22951",
    "date": "2026-12-14",
    "time": "22:00",
    "sport": "斯诺克",
@@ -4048,25 +3597,25 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-14-2300-38193",
+   "id": "wst-2026苏格兰公开赛-2026-12-14-2200-30432",
    "date": "2026-12-14",
-   "time": "23:00",
+   "time": "22:00",
    "sport": "斯诺克",
    "tour": "斯诺克苏格兰公开赛",
    "stage": "正赛 首轮",
    "medal": false,
    "pairs": [
     {
-     "name": "巴里·霍金斯",
-     "code": "",
-     "cn": false
+     "name": "周跃龙",
+     "code": "CN",
+     "cn": true
     },
     {
-     "name": "利亚姆·普伦",
+     "name": "迪伦·埃默里",
      "code": "",
      "cn": false
     }
@@ -4079,56 +3628,25 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-14-2300-64102",
+   "id": "wst-2026苏格兰公开赛-2026-12-14-2200-50234",
    "date": "2026-12-14",
-   "time": "23:00",
+   "time": "22:00",
    "sport": "斯诺克",
    "tour": "斯诺克苏格兰公开赛",
    "stage": "正赛 首轮",
    "medal": false,
    "pairs": [
     {
-     "name": "吴宜泽",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "刘宏宇",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国德比",
-   "src": "WPBSA",
-   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
-   "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "wst-2026苏格兰公开赛-2026-12-14-2300-7012",
-   "date": "2026-12-14",
-   "time": "23:00",
-   "sport": "斯诺克",
-   "tour": "斯诺克苏格兰公开赛",
-   "stage": "正赛 首轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "塔猜亚·乌诺",
+     "name": "马克·塞尔比",
      "code": "",
      "cn": false
     },
     {
-     "name": "本·伍拉斯顿",
+     "name": "马特乌斯·巴拉诺夫斯基",
      "code": "",
      "cn": false
     }
@@ -4141,11 +3659,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-14-2300-83028",
+   "id": "wst-2026苏格兰公开赛-2026-12-14-2300-22824",
    "date": "2026-12-14",
    "time": "23:00",
    "sport": "斯诺克",
@@ -4172,25 +3690,25 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-0400-72313",
-   "date": "2026-12-15",
-   "time": "04:00",
+   "id": "wst-2026苏格兰公开赛-2026-12-14-2300-23600",
+   "date": "2026-12-14",
+   "time": "23:00",
    "sport": "斯诺克",
    "tour": "斯诺克苏格兰公开赛",
    "stage": "正赛 首轮",
    "medal": false,
    "pairs": [
     {
-     "name": "马克·艾伦",
+     "name": "巴里·霍金斯",
      "code": "",
      "cn": false
     },
     {
-     "name": "马丁·奥唐奈",
+     "name": "利亚姆·普伦",
      "code": "",
      "cn": false
     }
@@ -4203,11 +3721,73 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-0400-74793",
+   "id": "wst-2026苏格兰公开赛-2026-12-14-2300-5617",
+   "date": "2026-12-14",
+   "time": "23:00",
+   "sport": "斯诺克",
+   "tour": "斯诺克苏格兰公开赛",
+   "stage": "正赛 首轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "吴宜泽",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "刘宏宇",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国德比",
+   "src": "WPBSA",
+   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
+   "source": "wpbsacn",
+   "fetchedAt": "2026-12-07 09:33",
+   "durationMin": 120
+  },
+  {
+   "id": "wst-2026苏格兰公开赛-2026-12-14-2300-76050",
+   "date": "2026-12-14",
+   "time": "23:00",
+   "sport": "斯诺克",
+   "tour": "斯诺克苏格兰公开赛",
+   "stage": "正赛 首轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "塔猜亚·乌诺",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "本·伍拉斯顿",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "WPBSA",
+   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
+   "source": "wpbsacn",
+   "fetchedAt": "2026-12-07 09:33",
+   "durationMin": 120
+  },
+  {
+   "id": "wst-2026苏格兰公开赛-2026-12-15-0400-40875",
    "date": "2026-12-15",
    "time": "04:00",
    "sport": "斯诺克",
@@ -4234,11 +3814,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-0400-93460",
+   "id": "wst-2026苏格兰公开赛-2026-12-15-0400-48034",
    "date": "2026-12-15",
    "time": "04:00",
    "sport": "斯诺克",
@@ -4265,11 +3845,42 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-0400-96154",
+   "id": "wst-2026苏格兰公开赛-2026-12-15-0400-76848",
+   "date": "2026-12-15",
+   "time": "04:00",
+   "sport": "斯诺克",
+   "tour": "斯诺克苏格兰公开赛",
+   "stage": "正赛 首轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "马克·艾伦",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "马丁·奥唐奈",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "WPBSA",
+   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
+   "source": "wpbsacn",
+   "fetchedAt": "2026-12-07 09:33",
+   "durationMin": 120
+  },
+  {
+   "id": "wst-2026苏格兰公开赛-2026-12-15-0400-82281",
    "date": "2026-12-15",
    "time": "04:00",
    "sport": "斯诺克",
@@ -4296,11 +3907,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-0500-37104",
+   "id": "wst-2026苏格兰公开赛-2026-12-15-0500-13848",
    "date": "2026-12-15",
    "time": "05:00",
    "sport": "斯诺克",
@@ -4327,11 +3938,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-0500-77034",
+   "id": "wst-2026苏格兰公开赛-2026-12-15-0500-77958",
    "date": "2026-12-15",
    "time": "05:00",
    "sport": "斯诺克",
@@ -4358,42 +3969,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-1900-61089",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "sport": "斯诺克",
-   "tour": "斯诺克苏格兰公开赛",
-   "stage": "正赛 首轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "加里·威尔逊",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "马修·塞尔特",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "WPBSA",
-   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
-   "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-1900-92134",
+   "id": "wst-2026苏格兰公开赛-2026-12-15-1900-5330",
    "date": "2026-12-15",
    "time": "19:00",
    "sport": "斯诺克",
@@ -4420,11 +4000,42 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-2200-13672",
+   "id": "wst-2026苏格兰公开赛-2026-12-15-1900-9305",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "sport": "斯诺克",
+   "tour": "斯诺克苏格兰公开赛",
+   "stage": "正赛 首轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "加里·威尔逊",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "马修·塞尔特",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "WPBSA",
+   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
+   "source": "wpbsacn",
+   "fetchedAt": "2026-12-07 09:33",
+   "durationMin": 120
+  },
+  {
+   "id": "wst-2026苏格兰公开赛-2026-12-15-2200-58896",
    "date": "2026-12-15",
    "time": "22:00",
    "sport": "斯诺克",
@@ -4451,42 +4062,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-2200-18256",
-   "date": "2026-12-15",
-   "time": "22:00",
-   "sport": "斯诺克",
-   "tour": "斯诺克苏格兰公开赛",
-   "stage": "正赛 首轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "袁思俊",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "伊恩·伯恩斯",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "WPBSA",
-   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
-   "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-2200-30494",
+   "id": "wst-2026苏格兰公开赛-2026-12-15-2200-80129",
    "date": "2026-12-15",
    "time": "22:00",
    "sport": "斯诺克",
@@ -4513,11 +4093,42 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-2200-73932",
+   "id": "wst-2026苏格兰公开赛-2026-12-15-2200-9276",
+   "date": "2026-12-15",
+   "time": "22:00",
+   "sport": "斯诺克",
+   "tour": "斯诺克苏格兰公开赛",
+   "stage": "正赛 首轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "袁思俊",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "伊恩·伯恩斯",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "WPBSA",
+   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
+   "source": "wpbsacn",
+   "fetchedAt": "2026-12-07 09:33",
+   "durationMin": 120
+  },
+  {
+   "id": "wst-2026苏格兰公开赛-2026-12-15-2200-97206",
    "date": "2026-12-15",
    "time": "22:00",
    "sport": "斯诺克",
@@ -4544,104 +4155,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-2300-6043",
-   "date": "2026-12-15",
-   "time": "23:00",
-   "sport": "斯诺克",
-   "tour": "斯诺克苏格兰公开赛",
-   "stage": "正赛 首轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "杰克逊·佩奇",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "艾伦·希尔",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "WPBSA",
-   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
-   "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-2300-62423",
-   "date": "2026-12-15",
-   "time": "23:00",
-   "sport": "斯诺克",
-   "tour": "斯诺克苏格兰公开赛",
-   "stage": "正赛 首轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "凯伦·威尔逊",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "乔丹·布朗",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "WPBSA",
-   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
-   "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-2300-91254",
-   "date": "2026-12-15",
-   "time": "23:00",
-   "sport": "斯诺克",
-   "tour": "斯诺克苏格兰公开赛",
-   "stage": "正赛 首轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "戴维·吉尔伯特",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "范争一",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "WPBSA",
-   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
-   "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "wst-2026苏格兰公开赛-2026-12-15-2300-94922",
+   "id": "wst-2026苏格兰公开赛-2026-12-15-2300-41375",
    "date": "2026-12-15",
    "time": "23:00",
    "sport": "斯诺克",
@@ -4668,56 +4186,56 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-16-0400-11910",
-   "date": "2026-12-16",
-   "time": "04:00",
+   "id": "wst-2026苏格兰公开赛-2026-12-15-2300-63642",
+   "date": "2026-12-15",
+   "time": "23:00",
    "sport": "斯诺克",
    "tour": "斯诺克苏格兰公开赛",
    "stage": "正赛 首轮",
    "medal": false,
    "pairs": [
     {
-     "name": "约翰·希金斯",
+     "name": "戴维·吉尔伯特",
      "code": "",
      "cn": false
     },
     {
-     "name": "尤利安·博伊科",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "WPBSA",
-   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
-   "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "wst-2026苏格兰公开赛-2026-12-16-0400-2779",
-   "date": "2026-12-16",
-   "time": "04:00",
-   "sport": "斯诺克",
-   "tour": "斯诺克苏格兰公开赛",
-   "stage": "正赛 首轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "庞俊旭",
+     "name": "范争一",
      "code": "CN",
      "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "WPBSA",
+   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
+   "source": "wpbsacn",
+   "fetchedAt": "2026-12-07 09:33",
+   "durationMin": 120
+  },
+  {
+   "id": "wst-2026苏格兰公开赛-2026-12-15-2300-94451",
+   "date": "2026-12-15",
+   "time": "23:00",
+   "sport": "斯诺克",
+   "tour": "斯诺克苏格兰公开赛",
+   "stage": "正赛 首轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "杰克逊·佩奇",
+     "code": "",
+     "cn": false
     },
     {
-     "name": "丹尼尔·韦尔斯",
+     "name": "艾伦·希尔",
      "code": "",
      "cn": false
     }
@@ -4730,11 +4248,42 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-16-0400-42712",
+   "id": "wst-2026苏格兰公开赛-2026-12-15-2300-94919",
+   "date": "2026-12-15",
+   "time": "23:00",
+   "sport": "斯诺克",
+   "tour": "斯诺克苏格兰公开赛",
+   "stage": "正赛 首轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "凯伦·威尔逊",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "乔丹·布朗",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "WPBSA",
+   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
+   "source": "wpbsacn",
+   "fetchedAt": "2026-12-07 09:33",
+   "durationMin": 120
+  },
+  {
+   "id": "wst-2026苏格兰公开赛-2026-12-16-0400-30382",
    "date": "2026-12-16",
    "time": "04:00",
    "sport": "斯诺克",
@@ -4761,11 +4310,73 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-16-0400-84338",
+   "id": "wst-2026苏格兰公开赛-2026-12-16-0400-3512",
+   "date": "2026-12-16",
+   "time": "04:00",
+   "sport": "斯诺克",
+   "tour": "斯诺克苏格兰公开赛",
+   "stage": "正赛 首轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "约翰·希金斯",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "尤利安·博伊科",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "WPBSA",
+   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
+   "source": "wpbsacn",
+   "fetchedAt": "2026-12-07 09:33",
+   "durationMin": 120
+  },
+  {
+   "id": "wst-2026苏格兰公开赛-2026-12-16-0400-37391",
+   "date": "2026-12-16",
+   "time": "04:00",
+   "sport": "斯诺克",
+   "tour": "斯诺克苏格兰公开赛",
+   "stage": "正赛 首轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "庞俊旭",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "丹尼尔·韦尔斯",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "WPBSA",
+   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
+   "source": "wpbsacn",
+   "fetchedAt": "2026-12-07 09:33",
+   "durationMin": 120
+  },
+  {
+   "id": "wst-2026苏格兰公开赛-2026-12-16-0400-82592",
    "date": "2026-12-16",
    "time": "04:00",
    "sport": "斯诺克",
@@ -4792,42 +4403,11 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   },
   {
-   "id": "wst-2026苏格兰公开赛-2026-12-16-0500-8274",
-   "date": "2026-12-16",
-   "time": "05:00",
-   "sport": "斯诺克",
-   "tour": "斯诺克苏格兰公开赛",
-   "stage": "正赛 首轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "肖恩·墨菲",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "吕昊天",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "WPBSA",
-   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
-   "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
-   "durationMin": 120
-  },
-  {
-   "id": "wst-2026苏格兰公开赛-2026-12-16-0500-96019",
+   "id": "wst-2026苏格兰公开赛-2026-12-16-0500-48957",
    "date": "2026-12-16",
    "time": "05:00",
    "sport": "斯诺克",
@@ -4854,7 +4434,38 @@ window.SCHEDULE_DATA = {
    "src": "WPBSA",
    "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
    "source": "wpbsacn",
-   "fetchedAt": "2026-12-06 08:37",
+   "fetchedAt": "2026-12-07 09:33",
+   "durationMin": 120
+  },
+  {
+   "id": "wst-2026苏格兰公开赛-2026-12-16-0500-65433",
+   "date": "2026-12-16",
+   "time": "05:00",
+   "sport": "斯诺克",
+   "tour": "斯诺克苏格兰公开赛",
+   "stage": "正赛 首轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "肖恩·墨菲",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "吕昊天",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "WPBSA",
+   "srcUrl": "https://wpbsacn.com/tournament-details/?id=df07011a-74f7-490b-b5d0-0f682987c12c",
+   "source": "wpbsacn",
+   "fetchedAt": "2026-12-07 09:33",
    "durationMin": 120
   }
  ]
