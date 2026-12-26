@@ -1,11 +1,11 @@
-/* 由 scripts/parse_sources.py 自动生成，请勿手改。生成时间: 2026-12-25 15:28 */
+/* 由 scripts/parse_sources.py 自动生成，请勿手改。生成时间: 2026-12-26 15:01 */
 window.SCHEDULE_DATA = {
  "app": "观赛日历",
- "generatedAt": "2026-12-25 15:28",
+ "generatedAt": "2026-12-26 15:01",
  "timezone": "Asia/Shanghai",
  "sources": {
   "wpbsacn": 91,
-  "zhibo8": 45
+  "zhibo8": 53
  },
  "sourceStatus": {
   "wpbsacn": {
@@ -14,7 +14,7 @@ window.SCHEDULE_DATA = {
    "note": "本次抓取为空，沿用上一版数据"
   },
   "zhibo8": {
-   "count": 45,
+   "count": 53,
    "fresh": true
   },
   "sofascore": {
@@ -2040,443 +2040,9 @@ window.SCHEDULE_DATA = {
    "stale": true
   },
   {
-   "id": "zb8-2026-12-25-1500-37024",
-   "date": "2026-12-25",
-   "time": "15:00",
-   "sport": "足球",
-   "tour": "全国青少年三大球 足球",
-   "stage": "全国青少年三大球男足U18/半决赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "广东U18",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "湖北男足U18",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-25-1900-54663",
-   "date": "2026-12-25",
-   "time": "19:00",
-   "sport": "足球",
-   "tour": "全国青少年三大球 足球",
-   "stage": "全国青少年三大球男足U18/半决赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "上海男足U18",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "江苏男足U18",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-25-1930-5723",
-   "date": "2026-12-25",
-   "time": "19:30",
-   "sport": "篮球",
-   "tour": "WCBA 女篮联赛",
-   "stage": "WCBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "山东赤水河酒",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "合肥文旅",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-25-1935-23489",
-   "date": "2026-12-25",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "上海",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "山东",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-25-1935-28320",
-   "date": "2026-12-25",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "同曦",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "浙江",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-25-1935-33299",
-   "date": "2026-12-25",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "深圳",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "广厦",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-25-1935-3516",
-   "date": "2026-12-25",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "四川",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "广州",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-25-1935-51110",
-   "date": "2026-12-25",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "宁波",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "江苏",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-25-2000-49233",
-   "date": "2026-12-25",
-   "time": "20:00",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "新疆",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "福建",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-25-2000-80880",
-   "date": "2026-12-25",
-   "time": "20:00",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "辽宁",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "天津",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-26-0100-60687",
+   "id": "zb8-2026-12-26-1300-53320",
    "date": "2026-12-26",
-   "time": "01:00",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "马刺",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "尼克斯",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-26-0330-19502",
-   "date": "2026-12-26",
-   "time": "03:30",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "热火",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "凯尔特人",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-26-0600-54377",
-   "date": "2026-12-26",
-   "time": "06:00",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "76人",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "湖人",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-26-0900-82213",
-   "date": "2026-12-26",
-   "time": "09:00",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "雷霆",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "森林狼",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-26-1000-8407",
-   "date": "2026-12-26",
-   "time": "10:00",
+   "time": "13:00",
    "sport": "篮球",
    "tour": "3x3 篮球",
    "stage": "FIBA-Open3X3广东省公开赛决赛day1",
@@ -2499,43 +2065,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-26-1130-94997",
-   "date": "2026-12-26",
-   "time": "11:30",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "掘金",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "勇士",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-26-1930-13563",
+   "id": "zb8-2026-12-26-1930-16104",
    "date": "2026-12-26",
    "time": "19:30",
    "sport": "篮球",
@@ -2562,42 +2096,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-26-1935-21307",
-   "date": "2026-12-26",
-   "time": "19:35",
-   "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "山西",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "青岛",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-26-1935-74056",
+   "id": "zb8-2026-12-26-1935-67748",
    "date": "2026-12-26",
    "time": "19:35",
    "sport": "篮球",
@@ -2624,11 +2127,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-26-1935-85840",
+   "id": "zb8-2026-12-26-1935-77689",
    "date": "2026-12-26",
    "time": "19:35",
    "sport": "篮球",
@@ -2655,11 +2158,42 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-26-2000-90727",
+   "id": "zb8-2026-12-26-1935-99355",
+   "date": "2026-12-26",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "山西",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "青岛",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-26-2000-58394",
    "date": "2026-12-26",
    "time": "20:00",
    "sport": "篮球",
@@ -2686,11 +2220,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-26-2030-73542",
+   "id": "zb8-2026-12-26-2030-85864",
    "date": "2026-12-26",
    "time": "20:30",
    "sport": "足球",
@@ -2717,42 +2251,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-26-2300-12788",
-   "date": "2026-12-26",
-   "time": "23:00",
-   "sport": "足球",
-   "tour": "英超联赛",
-   "stage": "英超第17轮",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "伊普斯维奇",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "布伦特福德",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-26-2300-51368",
+   "id": "zb8-2026-12-26-2300-22443",
    "date": "2026-12-26",
    "time": "23:00",
    "sport": "足球",
@@ -2779,11 +2282,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-26-2300-53926",
+   "id": "zb8-2026-12-26-2300-27039",
    "date": "2026-12-26",
    "time": "23:00",
    "sport": "足球",
@@ -2792,12 +2295,12 @@ window.SCHEDULE_DATA = {
    "medal": false,
    "pairs": [
     {
-     "name": "富勒姆",
+     "name": "伊普斯维奇",
      "code": "",
      "cn": false
     },
     {
-     "name": "布莱顿",
+     "name": "布伦特福德",
      "code": "",
      "cn": false
     }
@@ -2810,11 +2313,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-26-2300-7651",
+   "id": "zb8-2026-12-26-2300-47490",
    "date": "2026-12-26",
    "time": "23:00",
    "sport": "足球",
@@ -2841,11 +2344,42 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-0130-93312",
+   "id": "zb8-2026-12-26-2300-47702",
+   "date": "2026-12-26",
+   "time": "23:00",
+   "sport": "足球",
+   "tour": "英超联赛",
+   "stage": "英超第17轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "富勒姆",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "布莱顿",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-27-0130-2663",
    "date": "2026-12-27",
    "time": "01:30",
    "sport": "足球",
@@ -2872,11 +2406,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-0200-40284",
+   "id": "zb8-2026-12-27-0200-40108",
    "date": "2026-12-27",
    "time": "02:00",
    "sport": "篮球",
@@ -2904,11 +2438,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-0400-30898",
+   "id": "zb8-2026-12-27-0400-46019",
    "date": "2026-12-27",
    "time": "04:00",
    "sport": "足球",
@@ -2935,11 +2469,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-0430-77967",
+   "id": "zb8-2026-12-27-0430-60979",
    "date": "2026-12-27",
    "time": "04:30",
    "sport": "篮球",
@@ -2967,11 +2501,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-0600-92692",
+   "id": "zb8-2026-12-27-0600-39711",
    "date": "2026-12-27",
    "time": "06:00",
    "sport": "篮球",
@@ -2999,11 +2533,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-0700-34843",
+   "id": "zb8-2026-12-27-0700-56135",
    "date": "2026-12-27",
    "time": "07:00",
    "sport": "篮球",
@@ -3031,11 +2565,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-0800-51786",
+   "id": "zb8-2026-12-27-0800-92111",
    "date": "2026-12-27",
    "time": "08:00",
    "sport": "篮球",
@@ -3063,43 +2597,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-0900-85519",
-   "date": "2026-12-27",
-   "time": "09:00",
-   "sport": "篮球",
-   "tour": "NBA",
-   "stage": "NBA常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "太阳",
-     "code": "",
-     "cn": false
-    },
-    {
-     "name": "独行侠",
-     "code": "",
-     "cn": false
-    }
-   ],
-   "chan": [
-    "咪咕",
-    "腾讯体育"
-   ],
-   "note": null,
-   "cnNote": "",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-27-0900-96930",
+   "id": "zb8-2026-12-27-0900-21023",
    "date": "2026-12-27",
    "time": "09:00",
    "sport": "篮球",
@@ -3127,11 +2629,43 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-1000-8407",
+   "id": "zb8-2026-12-27-0900-65575",
+   "date": "2026-12-27",
+   "time": "09:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "太阳",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "独行侠",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-27-1000-53320",
    "date": "2026-12-27",
    "time": "10:00",
    "sport": "篮球",
@@ -3156,11 +2690,11 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-1130-56632",
+   "id": "zb8-2026-12-27-1130-17066",
    "date": "2026-12-27",
    "time": "11:30",
    "sport": "篮球",
@@ -3188,73 +2722,40 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-1930-26509",
+   "id": "zb8-2026-12-27-1500-68390",
    "date": "2026-12-27",
-   "time": "19:30",
-   "sport": "篮球",
-   "tour": "WCBA 女篮联赛",
-   "stage": "WCBA常规赛",
-   "medal": false,
+   "time": "15:00",
+   "sport": "足球",
+   "tour": "全民 足球",
+   "stage": "全国青少年三大球男足U18决赛",
+   "medal": true,
    "pairs": [
     {
-     "name": "广东奥普特",
-     "code": "CN",
-     "cn": true
-    },
-    {
-     "name": "山东赤水河酒",
-     "code": "CN",
-     "cn": true
-    }
-   ],
-   "chan": [
-    "咪咕"
-   ],
-   "note": null,
-   "cnNote": "中国球队对决",
-   "src": "直播吧",
-   "srcUrl": "https://www.zhibo8.com/",
-   "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
-   "durationMin": 120
-  },
-  {
-   "id": "zb8-2026-12-27-1930-29993",
-   "date": "2026-12-27",
-   "time": "19:30",
-   "sport": "篮球",
-   "tour": "中国男篮赛事",
-   "stage": "NBL常规赛",
-   "medal": false,
-   "pairs": [
-    {
-     "name": "长沙勇胜",
+     "name": "湖北男足U18",
      "code": "",
      "cn": false
     },
     {
-     "name": "贵州猛龙",
+     "name": "上海男足U18",
      "code": "",
      "cn": false
     }
    ],
-   "chan": [
-    "CCTV5"
-   ],
+   "chan": [],
    "note": null,
    "cnNote": "",
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-1930-93133",
+   "id": "zb8-2026-12-27-1930-19023",
    "date": "2026-12-27",
    "time": "19:30",
    "sport": "篮球",
@@ -3281,25 +2782,25 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-1935-38822",
+   "id": "zb8-2026-12-27-1930-62673",
    "date": "2026-12-27",
-   "time": "19:35",
+   "time": "19:30",
    "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
+   "tour": "WCBA 女篮联赛",
+   "stage": "WCBA常规赛",
    "medal": false,
    "pairs": [
     {
-     "name": "浙江",
+     "name": "广东奥普特",
      "code": "CN",
      "cn": true
     },
     {
-     "name": "宁波",
+     "name": "山东赤水河酒",
      "code": "CN",
      "cn": true
     }
@@ -3312,42 +2813,42 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-1935-44798",
+   "id": "zb8-2026-12-27-1930-74161",
    "date": "2026-12-27",
-   "time": "19:35",
+   "time": "19:30",
    "sport": "篮球",
-   "tour": "CBA 联赛",
-   "stage": "CBA常规赛",
+   "tour": "中国男篮赛事",
+   "stage": "NBL常规赛",
    "medal": false,
    "pairs": [
     {
-     "name": "深圳",
-     "code": "CN",
-     "cn": true
+     "name": "长沙勇胜",
+     "code": "",
+     "cn": false
     },
     {
-     "name": "同曦",
-     "code": "CN",
-     "cn": true
+     "name": "贵州猛龙",
+     "code": "",
+     "cn": false
     }
    ],
    "chan": [
-    "咪咕"
+    "CCTV5"
    ],
    "note": null,
-   "cnNote": "中国球队对决",
+   "cnNote": "",
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-1935-56573",
+   "id": "zb8-2026-12-27-1935-46550",
    "date": "2026-12-27",
    "time": "19:35",
    "sport": "篮球",
@@ -3374,11 +2875,42 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-1935-79329",
+   "id": "zb8-2026-12-27-1935-60411",
+   "date": "2026-12-27",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "浙江",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "宁波",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-27-1935-76168",
    "date": "2026-12-27",
    "time": "19:35",
    "sport": "篮球",
@@ -3405,11 +2937,42 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
-   "id": "zb8-2026-12-27-2200-62993",
+   "id": "zb8-2026-12-27-1935-78540",
+   "date": "2026-12-27",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "深圳",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "同曦",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-27-2200-34859",
    "date": "2026-12-27",
    "time": "22:00",
    "sport": "足球",
@@ -3436,7 +2999,701 @@ window.SCHEDULE_DATA = {
    "src": "直播吧",
    "srcUrl": "https://www.zhibo8.com/",
    "source": "zhibo8",
-   "fetchedAt": "2026-12-25 07:28",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0000-68869",
+   "date": "2026-12-28",
+   "time": "00:00",
+   "sport": "足球",
+   "tour": "亚冠精英联赛",
+   "stage": "亚冠精英联赛西亚区第3轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "利雅得胜利",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "迪拜祈祷",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0030-70118",
+   "date": "2026-12-28",
+   "time": "00:30",
+   "sport": "足球",
+   "tour": "英超联赛",
+   "stage": "英超第17轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "曼联",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "诺丁汉森林",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0300-67615",
+   "date": "2026-12-28",
+   "time": "03:00",
+   "sport": "足球",
+   "tour": "英超联赛",
+   "stage": "英超第17轮",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "水晶宫",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "阿森纳",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0430-94520",
+   "date": "2026-12-28",
+   "time": "04:30",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "雷霆",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "火箭",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0700-40888",
+   "date": "2026-12-28",
+   "time": "07:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "篮网",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "尼克斯",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0700-43372",
+   "date": "2026-12-28",
+   "time": "07:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "奇才",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "骑士",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0700-57114",
+   "date": "2026-12-28",
+   "time": "07:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "黄蜂",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "热火",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0700-92202",
+   "date": "2026-12-28",
+   "time": "07:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "爵士",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "国王",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0700-93147",
+   "date": "2026-12-28",
+   "time": "07:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "雄鹿",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "魔术",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0800-18639",
+   "date": "2026-12-28",
+   "time": "08:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "老鹰",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "马刺",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0800-45283",
+   "date": "2026-12-28",
+   "time": "08:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "开拓者",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "活塞",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0900-53292",
+   "date": "2026-12-28",
+   "time": "09:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "步行者",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "掘金",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-0930-26699",
+   "date": "2026-12-28",
+   "time": "09:30",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "森林狼",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "勇士",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-1000-76154",
+   "date": "2026-12-28",
+   "time": "10:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "灰熊",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "湖人",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-1000-92104",
+   "date": "2026-12-28",
+   "time": "10:00",
+   "sport": "篮球",
+   "tour": "NBA",
+   "stage": "NBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "76人",
+     "code": "",
+     "cn": false
+    },
+    {
+     "name": "快船",
+     "code": "",
+     "cn": false
+    }
+   ],
+   "chan": [
+    "咪咕",
+    "腾讯体育"
+   ],
+   "note": null,
+   "cnNote": "",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-1930-34048",
+   "date": "2026-12-28",
+   "time": "19:30",
+   "sport": "篮球",
+   "tour": "WCBA 女篮联赛",
+   "stage": "WCBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "合肥文旅",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "四川远达美乐",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-1935-26283",
+   "date": "2026-12-28",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "北控",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "广东",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-1935-48606",
+   "date": "2026-12-28",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "广厦",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "青岛",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-1935-66367",
+   "date": "2026-12-28",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "山东",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "辽宁",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-1935-72205",
+   "date": "2026-12-28",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "山西",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "福建",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-1935-75492",
+   "date": "2026-12-28",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "四川",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "北京",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
+   "durationMin": 120
+  },
+  {
+   "id": "zb8-2026-12-28-1935-90293",
+   "date": "2026-12-28",
+   "time": "19:35",
+   "sport": "篮球",
+   "tour": "CBA 联赛",
+   "stage": "CBA常规赛",
+   "medal": false,
+   "pairs": [
+    {
+     "name": "天津",
+     "code": "CN",
+     "cn": true
+    },
+    {
+     "name": "吉林",
+     "code": "CN",
+     "cn": true
+    }
+   ],
+   "chan": [
+    "咪咕"
+   ],
+   "note": null,
+   "cnNote": "中国球队对决",
+   "src": "直播吧",
+   "srcUrl": "https://www.zhibo8.com/",
+   "source": "zhibo8",
+   "fetchedAt": "2026-12-26 07:01",
    "durationMin": 120
   },
   {
